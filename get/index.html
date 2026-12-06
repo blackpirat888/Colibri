@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get Colibri — Official Google Play Download</title>
+  <meta name="description" content="Download Colibri on Google Play — 100% offline Android utility for structural pattern analysis. One click, endless opportunities." />
+  <link rel="canonical" href="https://blackpirat888.github.io/Colibri/get/" />
+  <meta name="theme-color" content="#090D16" />
+  <style>
+    :root {
+      --bg: #090d16;
+      --card: #111827;
+      --border: rgba(224, 184, 76, 0.28);
+      --gold: #e0b84c;
+      --gold-light: #f6dc8b;
+      --text: #f9fafb;
+      --muted: #9ca3af;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #17223b 0%, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .box {
+      width: 100%;
+      max-width: 440px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 32px 26px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+    .logo {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 16px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #f6dc8b 0%, #b8891e 100%);
+      color: #090d16;
+      font-size: 1.9rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px rgba(224, 184, 76, 0.28);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--gold-light);
+      background: rgba(224, 184, 76, 0.12);
+      border: 1px solid var(--border);
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      letter-spacing: 0.03em;
+    }
+    h1 {
+      font-size: 1.75rem;
+      margin-bottom: 6px;
+      background: linear-gradient(180deg, #fff6d6 0%, #d4af37 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .tagline {
+      color: var(--muted);
+      font-size: 0.96rem;
+      margin-bottom: 22px;
+      line-height: 1.5;
+    }
+    .btn-play {
+      display: block;
+      width: 100%;
+      background: linear-gradient(135deg, #f6dc8b 0%, #c8982a 100%);
+      color: #090d16;
+      font-weight: 700;
+      font-size: 1.03rem;
+      padding: 15px 20px;
+      border-radius: 14px;
+      text-decoration: none;
+      margin-bottom: 12px;
+      box-shadow: 0 8px 24px rgba(212, 175, 55, 0.24);
+    }
+    .btn-outline {
+      display: block;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 12px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      cursor: pointer;
+      margin-bottom: 10px;
+    }
+    .facts {
+      margin: 18px 0;
+      padding: 14px;
+      border-radius: 12px;
+      background: rgba(9, 13, 22, 0.55);
+      font-size: 0.84rem;
+      color: var(--muted);
+      line-height: 1.55;
+      text-align: left;
+    }
+    .device-note {
+      font-size: 0.8rem;
+      color: var(--gold-light);
+      margin-bottom: 14px;
+      display: none;
+    }
+    .lang-row {
+      margin-top: 14px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .lang-link {
+      background: none;
+      border: none;
+      color: var(--gold-light);
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.82rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <div class="logo">C</div>
+    <span class="badge" id="badge">100% OFFLINE · ANDROID</span>
+    <h1>Colibri</h1>
+    <p class="tagline" id="tagline">One click — endless opportunities. Pure offline on-device structural pattern engine.</p>
+
+    <p class="device-note" id="ios-note"></p>
+
+    <a class="btn-play" id="play-btn" href="https://play.google.com/store/apps/details?id=com.colibrilabs.colibri" rel="noopener">
+      Open in Google Play
+    </a>
+
+    <button class="btn-outline" id="copy-btn" type="button" onclick="copyPlayLink()">
+      Copy Google Play Link
+    </button>
+
+    <a class="btn-outline" id="docs-btn" href="../">
+      Official Website, FAQ &amp; Privacy
+    </a>
+
+    <div class="facts" id="facts">
+      • 100% offline execution on your smartphone<br/>
+      • Embedded read-only dataset (~3.7M entries)<br/>
+      • $1.11 one-time purchase — zero ads, zero subscriptions
+    </div>
+
+    <div class="lang-row">
+      <button class="lang-link" onclick="applyLang('en')">English</button>
+      <span>·</span>
+      <button class="lang-link" onclick="applyLang('ru')">Русский</button>
+    </div>
+  </div>
+
+  <script>
+    var PLAY_WEB = "https://play.google.com/store/apps/details?id=com.colibrilabs.colibri";
+    var currentLang = "en";
+
+    var COPY = {
+      en: {
+        badge: "100% OFFLINE · ANDROID",
+        tagline: "One click — endless opportunities. Pure offline on-device structural pattern engine.",
+        playBtn: "Get Colibri on Google Play",
+        copyBtn: "Copy Google Play Link",
+        copied: "Link Copied!",
+        docsBtn: "Official Website, FAQ & Privacy",
+        facts: "• 100% offline execution on your smartphone<br/>• Embedded read-only dataset (~3.7M entries)<br/>• $1.11 one-time purchase — zero ads, zero subscriptions",
+        nonAndroid: "Note: Colibri is built exclusively for Android devices (Google Play)."
+      },
+      ru: {
+        badge: "100% ОФЛАЙН · ANDROID",
+        tagline: "Один клик — безграничные возможности. Автономный движок прямо на вашем смартфоне.",
+        playBtn: "Открыть в Google Play",
+        copyBtn: "Скопировать ссылку Google Play",
+        copied: "Ссылка скопирована!",
+        docsBtn: "Официальный сайт, FAQ и Политика",
+        facts: "• 100% офлайн-работа без интернета и серверов<br/>• Встроенная база только для чтения (~3,7 млн записей)<br/>• $1.11 один раз — без рекламы и подписок",
+        nonAndroid: "Обратите внимание: Colibri доступен только для смартфонов Android (Google Play)."
+      }
+    };
+
+    function applyLang(lang) {
+      currentLang = (lang === "ru") ? "ru" : "en";
+      var t = COPY[currentLang];
+      document.documentElement.lang = currentLang;
+      document.getElementById("badge").textContent = t.badge;
+      document.getElementById("tagline").textContent = t.tagline;
+      document.getElementById("play-btn").textContent = t.playBtn;
+      document.getElementById("copy-btn").textContent = t.copyBtn;
+      document.getElementById("docs-btn").textContent = t.docsBtn;
+      document.getElementById("facts").innerHTML = t.facts;
+      document.getElementById("ios-note").textContent = t.nonAndroid;
+    }
+
+    function copyPlayLink() {
+      var t = COPY[currentLang];
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(PLAY_WEB).then(function() {
+          document.getElementById("copy-btn").textContent = t.copied;
+          setTimeout(function() { document.getElementById("copy-btn").textContent = t.copyBtn; }, 2000);
+        });
+      }
+    }
+
+    (function init() {
+      var ua = navigator.userAgent || "";
+      var isAndroid = /Android/i.test(ua);
+      var isIOS = /iPhone|iPad|iPod/i.test(ua);
+
+      // Preserve UTM parameters if passed from Instagram / Meta Ads
+      var qs = window.location.search;
+      if (qs && qs.length > 1) {
+        var extra = qs.substring(1);
+        var finalUrl = PLAY_WEB + "&" + extra;
+        document.getElementById("play-btn").href = finalUrl;
+      }
+
+      var navLang = (navigator.language || navigator.userLanguage || "en").toLowerCase();
+      if (navLang.indexOf("ru") === 0 || navLang.indexOf("kk") === 0 || navLang.indexOf("uk") === 0 || navLang.indexOf("be") === 0) {
+        applyLang("ru");
+      } else {
+        applyLang("en");
+      }
+
+      if (!isAndroid && isIOS) {
+        document.getElementById("ios-note").style.display = "block";
+      }
+    })();
+  </script>
+</body>
+</html>
