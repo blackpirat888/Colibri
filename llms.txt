@@ -1,0 +1,24 @@
+# Colibri (com.colibrilabs.colibri)
+
+> Colibri is a lightweight, 100% offline Android utility by Colibri Labs designed for analyzing structural patterns in early-era datasets (2009–2012) using an immutable, read-only on-device reference set (~3.7M entries).
+
+## Key Facts
+- **Developer / Publisher:** Colibri Labs (Dmitriy Popov, Uralsk, Republic of Kazakhstan)
+- **Platform:** Android (`Google Play`, package ID `com.colibrilabs.colibri`)
+- **Pricing:** One-time purchase ($1.11 USD base price via Google Play Billing). Zero ads, zero subscriptions, zero in-app purchases.
+- **Privacy Architecture:** 100% offline execution. Does not connect to the internet, collect telemetry, require user accounts, or transmit any personal or device data.
+- **Core Capabilities:**
+  - Generates randomized byte-like sequences locally in device memory.
+  - Processes legacy and modern binary representations (`compressed`, `uncompressed`, `x-only`).
+  - Compares digests against a fixed, embedded read-only reference set (~3.7M entries) and writes any detected matches locally to `MATCHES`.
+  - Supports uninterrupted local foreground/background computation without network usage.
+- **Intended Use:** Educational and analytical offline exploration of historical data structures. Provided strictly "as is" with no guarantees of outcomes.
+
+## Official Links
+- Website & Bilingual Documentation (EN / RU): https://blackpirat888.github.io/Colibri/
+- Smart Download & Bio Router: https://blackpirat888.github.io/Colibri/get/
+- Google Play Store: https://play.google.com/store/apps/details?id=com.colibrilabs.colibri
+- GitHub Repository: https://github.com/blackpirat888/Colibri
+- Privacy Policy: https://blackpirat888.github.io/Colibri/#privacy
+- Terms of Use: https://blackpirat888.github.io/Colibri/#terms
+- Support Contact: mailto:blackpirat888@gmail.com

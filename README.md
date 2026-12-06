@@ -1,69 +1,39 @@
-# 🐦 Colibri
+# Colibri — Offline Structural Pattern Analysis Utility (Android)
 
-**Colibri** is a lightweight offline utility designed for analyzing structural patterns in early-era datasets (2009–2012).
-It works entirely on-device using an embedded, read-only reference set.
+Official public documentation, smart store router, FAQ, and legal repository for **Colibri** (`com.colibrilabs.colibri`) by **Colibri Labs**.
 
----
-
-### 🚀 Features
-
-* Generates randomized byte-like data internally
-* Processes legacy and modern binary formats (compressed, uncompressed, x-only)
-* Matches computed digests against a fixed reference set
-* Logs any detected matches to a local file (MATCHES)
-* Operates without any network or cloud dependencies
-
-Colibri uses optimized local algorithms to ensure efficient, private, and isolated computation.
+- **Website & FAQ (EN / RU):** https://blackpirat888.github.io/Colibri/
+- **Bio & Store Router (`/get/`):** https://blackpirat888.github.io/Colibri/get/
+- **Google Play:** https://play.google.com/store/apps/details?id=com.colibrilabs.colibri
 
 ---
 
-### 🔐 Privacy & Security
+## What Colibri Does (and Does Not Do)
 
-**Colibri does not**:
+Colibri is a lightweight, self-contained Android utility engineered for offline structural pattern analysis across early-era datasets (2009–2012) using an immutable, read-only on-device reference set:
 
-* Connect to the internet
-* Collect or transmit any personal or device data
-* Require login or registration
-* Access contacts, media, files, or location
+1. **Local Byte Generation** — Generates randomized byte-like sequences directly on your device in an isolated memory space.
+2. **Multi-Format Binary Processing** — Evaluates legacy and modern structural formats (`compressed`, `uncompressed`, and `x-only` representations) at native speed.
+3. **Read-Only Reference Matching & Local Logging** — Compares computed digests against an embedded reference dataset (~3.7M entries) and writes any detected structural matches exclusively to a local on-device file (`MATCHES`).
 
-**Colibri does**:
-
-* Run 100% offline
-* Operate in a self-contained environment
-* Keep your activity entirely private
-* Use an immutable, embedded dataset
-
-📄 [View Privacy Policy](https://github.com/blackpirat888/Colibri/blob/main/PRIVACY.md)
+**Colibri is NOT** a cloud service, network client, financial investment product, or live-network tool. It does not connect to external servers, interact with live networks, or guarantee any external outcomes.
 
 ---
 
-### ⚖️ Terms of Use
+## Honest Platform Pricing (One-Time Purchase, Zero Recurring Fees)
 
-By using **Colibri**, you agree to the following:
-
-* The app is provided "as is" with no guarantees
-* The developer is not liable for outcomes or misuse
-* Users are solely responsible for compliance with local laws
-* Colibri may continue running in the background while computations are active.
-  This behavior is required for uninterrupted local processing and does not involve any internet use or data transmission.
-
-📄 [View Terms of Use](https://github.com/blackpirat888/Colibri/blob/main/TERMS.md)
+| Platform | Model | Subscriptions & Ads | Base Price |
+| :--- | :--- | :--- | :--- |
+| **Android** (`Google Play`) | Full offline access upon download | Zero ads, zero subscriptions, zero in-app upsells | **$1.11 USD** base (regional Google Play Billing applies) |
+| **iOS / Desktop** | Not currently available | — | Android-only (`Android 8.0+`) |
 
 ---
 
-### 🧩 Intended Use
+## Security, Privacy & Legal Links
 
-**Colibri** is built for:
-
-* Educational exploration of historical data structures
-* Offline research of legacy cryptographic patterns
-* Analytical use in secure, private environments
-
-➡️ It is not meant for interacting with live systems or real-time networks.
-
----
-
-## 📬 Contact
-
-For inquiries or support, contact: 
-**blackpirat888@gmail.com**
+- **100% Offline Execution:** Zero internet permissions required for core analysis; no telemetry, analytics SDKs, or cloud transmissions.
+- **No Account or Personal Data:** Runs immediately without registration, login, contacts, media, or location access.
+- **Background Continuity:** Optional foreground/background computation keeps local on-device processing active without network usage.
+- **Privacy Policy (EN / RU):** [Web #privacy](https://blackpirat888.github.io/Colibri/#privacy) · [Web #privacy-ru](https://blackpirat888.github.io/Colibri/#privacy-ru) · [PRIVACY.md](./PRIVACY.md)
+- **Terms of Use (EN / RU):** [Web #terms](https://blackpirat888.github.io/Colibri/#terms) · [Web #terms-ru](https://blackpirat888.github.io/Colibri/#terms-ru) · [TERMS.md](./TERMS.md)
+- **Publisher & Support:** Colibri Labs (Dmitriy Popov, Uralsk, Republic of Kazakhstan) — [blackpirat888@gmail.com](mailto:blackpirat888@gmail.com)

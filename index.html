@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colibri — Offline Structural Pattern Analysis Utility | Colibri Labs</title>
+  <meta name="description" content="Colibri (com.colibrilabs.colibri) is a 100% offline Android utility for analyzing structural patterns in early-era datasets (2009–2012). One-time purchase, zero ads, zero subscriptions." />
+  <link rel="canonical" href="https://blackpirat888.github.io/Colibri/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Colibri — One Click, Endless Opportunities" />
+  <meta property="og:description" content="100% offline on-device engine for structural pattern analysis in early-era datasets (2009–2012). Zero ads, zero subscriptions, complete privacy." />
+  <meta property="og:url" content="https://blackpirat888.github.io/Colibri/" />
+  <meta name="theme-color" content="#090D16" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Colibri",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "identifier": "com.colibrilabs.colibri",
+    "url": "https://blackpirat888.github.io/Colibri/",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.colibrilabs.colibri",
+    "description": "Lightweight 100% offline Android utility designed for analyzing structural patterns in early-era datasets (2009–2012) using an embedded read-only reference set.",
+    "author": {
+      "@type": "Organization",
+      "name": "Colibri Labs",
+      "email": "blackpirat888@gmail.com"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "1.11",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #090d16;
+      --bg-card: #111827;
+      --bg-card-alt: #0d1320;
+      --border: rgba(212, 175, 55, 0.22);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --gold: #e0b84c;
+      --gold-light: #f6dc8b;
+      --gold-dim: rgba(224, 184, 76, 0.14);
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --emerald: #34d399;
+      --maxw: 960px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #162038 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+
+    a { color: var(--gold-light); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      background: rgba(9, 13, 22, 0.86);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.2rem;
+      letter-spacing: 0.02em;
+      color: var(--gold-light);
+    }
+
+    .brand-badge {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #f6dc8b 0%, #b8891e 100%);
+      color: #090d16;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 0.92rem;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 2px;
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: linear-gradient(135deg, #f3cf7a, #c7982c);
+      color: #090d16;
+    }
+
+    .hero {
+      padding: 68px 0 48px;
+      text-align: center;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--gold-dim);
+      border: 1px solid var(--border);
+      color: var(--gold-light);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+      letter-spacing: 0.03em;
+    }
+
+    h1 {
+      font-size: clamp(2.1rem, 5vw, 3.2rem);
+      line-height: 1.15;
+      margin-bottom: 14px;
+      background: linear-gradient(180deg, #fff6d6 0%, #d4af37 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      max-width: 680px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #f6dc8b 0%, #c8982a 100%);
+      color: #090d16;
+      font-weight: 700;
+      padding: 13px 26px;
+      border-radius: 12px;
+      box-shadow: 0 8px 26px rgba(212, 175, 55, 0.25);
+      transition: transform 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      text-decoration: none;
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-weight: 600;
+      padding: 13px 22px;
+      border-radius: 12px;
+    }
+
+    .btn-secondary:hover {
+      background: #172033;
+      text-decoration: none;
+    }
+
+    .meta-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    section {
+      padding: 34px 0;
+    }
+
+    h2 {
+      font-size: 1.55rem;
+      margin-bottom: 18px;
+      color: var(--gold-light);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-card-alt) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 22px;
+    }
+
+    .card.highlight {
+      border-color: var(--border);
+    }
+
+    .card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+
+    .card p, .card li {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .card ul {
+      padding-left: 18px;
+      margin-top: 8px;
+    }
+
+    .card li + li {
+      margin-top: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border-subtle);
+      font-size: 0.94rem;
+    }
+
+    th {
+      background: rgba(224, 184, 76, 0.09);
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    td { color: var(--muted); }
+    td strong { color: var(--text); }
+
+    .faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 12px;
+    }
+
+    .faq-item h3 {
+      font-size: 1rem;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .faq-item p {
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    .legal-box {
+      background: var(--bg-card-alt);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+
+    .legal-box h3 {
+      color: var(--gold-light);
+      margin-bottom: 10px;
+      font-size: 1.18rem;
+    }
+
+    .legal-box p, .legal-box li {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 8px;
+    }
+
+    .legal-box ul {
+      padding-left: 18px;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 32px 0 48px;
+      border-top: 1px solid var(--border-subtle);
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+
+    [data-lang="ru"] { display: none; }
+    body.lang-ru [data-lang="en"] { display: none; }
+    body.lang-ru [data-lang="ru"] { display: block; }
+    body.lang-ru span[data-lang="ru"], body.lang-ru a[data-lang="ru"] { display: inline; }
+    span[data-lang="en"], a[data-lang="en"] { display: inline; }
+    span[data-lang="ru"], a[data-lang="ru"] { display: none; }
+
+    /* Keep anchor legal targets accessible if jumped to directly */
+    .legal-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <span class="brand-badge">C</span>
+        <span>Colibri</span>
+      </div>
+      <div class="nav-links">
+        <a href="#features" data-lang="en">Features</a>
+        <a href="#features" data-lang="ru">Возможности</a>
+        <a href="#pricing" data-lang="en">Pricing</a>
+        <a href="#pricing" data-lang="ru">Цена</a>
+        <a href="#faq" data-lang="en">FAQ</a>
+        <a href="#faq" data-lang="ru">Вопросы</a>
+        <a href="#privacy" data-lang="en">Privacy</a>
+        <a href="#privacy-ru" data-lang="ru">Конфиденциальность</a>
+        <a href="#terms" data-lang="en">Terms</a>
+        <a href="#terms-ru" data-lang="ru">Условия</a>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
+          <button class="lang-btn" id="btn-ru" onclick="setLang('ru')">RU</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO EN -->
+    <section class="hero" data-lang="en">
+      <span class="pill">100% OFFLINE ANDROID ENGINE · ZERO SUBSCRIPTIONS</span>
+      <h1>Colibri — One Click, Endless Opportunities</h1>
+      <p class="subtitle">
+        Lightweight on-device utility for structural pattern analysis in early-era datasets (2009–2012).
+        Runs completely offline against an embedded read-only reference set (~3.7M entries) with zero telemetry.
+      </p>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.colibrilabs.colibri" rel="noopener">
+          Get it on Google Play
+        </a>
+        <a class="btn-secondary" href="./get/">
+          Smart Store Link (/get/)
+        </a>
+      </div>
+      <p class="meta-note">Package ID: <code>com.colibrilabs.colibri</code> · One-time purchase ($1.11 USD base) · No ads, no accounts</p>
+    </section>
+
+    <!-- HERO RU -->
+    <section class="hero" data-lang="ru">
+      <span class="pill">100% ОФЛАЙН-ДВИЖОК НА ANDROID · БЕЗ ПОДПИСОК</span>
+      <h1>Colibri — Один клик, безграничные возможности</h1>
+      <p class="subtitle">
+        Лёгкая автономная утилита для анализа структурных паттернов в исторических наборах данных (2009–2012).
+        Работает полностью офлайн на вашем смартфоне со встроенной неизменяемой эталонной базой (~3,7 млн записей).
+      </p>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.colibrilabs.colibri" rel="noopener">
+          Скачать в Google Play
+        </a>
+        <a class="btn-secondary" href="./get/">
+          Быстрая ссылка (/get/)
+        </a>
+      </div>
+      <p class="meta-note">Пакет: <code>com.colibrilabs.colibri</code> · Разовая покупка ($1.11 USD базовая цена) · Без рекламы и регистрации</p>
+    </section>
+
+    <!-- FEATURES EN -->
+    <section id="features" data-lang="en">
+      <h2>What Colibri Does (and Does Not Do)</h2>
+      <div class="grid-3">
+        <div class="card highlight">
+          <h3>1. On-Device Byte Engine</h3>
+          <p>Generates randomized byte-like sequences strictly inside local device memory and evaluates legacy and modern binary representations (<code>compressed</code>, <code>uncompressed</code>, and <code>x-only</code>).</p>
+        </div>
+        <div class="card highlight">
+          <h3>2. Embedded Reference Set</h3>
+          <p>Matches computed cryptographic digests locally against an immutable, read-only embedded dataset (~3.7M structural entries from 2009–2012) and logs any hits to a local <code>MATCHES</code> file.</p>
+        </div>
+        <div class="card highlight">
+          <h3>3. True Air-Gapped Privacy</h3>
+          <p>Operates without internet connections, cloud servers, logins, or analytics trackers. Optional background execution keeps local computation running smoothly on your phone.</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:18px;">
+        <div class="card">
+          <h3>Built For</h3>
+          <ul>
+            <li>Educational exploration of historical binary and hash data structures</li>
+            <li>Offline benchmarking and structural pattern research on mobile hardware</li>
+            <li>Self-contained, private operation with zero external dependencies</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>What Colibri Is NOT</h3>
+          <ul>
+            <li>Not a cloud service, wallet, exchange, or live-network client</li>
+            <li>Does not connect to live networks or process external user files</li>
+            <li>Does not guarantee matches or financial outcomes (provided strictly "as is")</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES RU -->
+    <section id="features-ru" data-lang="ru">
+      <h2>Что делает (и чего не делает) Colibri</h2>
+      <div class="grid-3">
+        <div class="card highlight">
+          <h3>1. Локальный генератор и расчёт</h3>
+          <p>Генерирует случайные байтовые последовательности в оперативной памяти устройства и обрабатывает классические и современные бинарные форматы (<code>compressed</code>, <code>uncompressed</code>, <code>x-only</code>).</p>
+        </div>
+        <div class="card highlight">
+          <h3>2. Встроенная эталонная база</h3>
+          <p>Сверяет вычисленные дайджесты с неизменяемым встроенным набором только для чтения (~3,7 млн записей 2009–2012 гг.) и сохраняет совпадения строго локально в файл <code>MATCHES</code>.</p>
+        </div>
+        <div class="card highlight">
+          <h3>3. Абсолютная офлайн-приватность</h3>
+          <p>Не требует интернета, серверов, регистрации или аналитических трекеров. Поддерживает фоновый режим для непрерывных локальных вычислений прямо на устройстве.</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:18px;">
+        <div class="card">
+          <h3>Для чего создан Colibri</h3>
+          <ul>
+            <li>Образовательное изучение исторических структур данных и алгоритмов</li>
+            <li>Автономный анализ бинарных паттернов на мобильном процессоре</li>
+            <li>Приватная работа в полностью изолированной среде на устройстве</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Чем Colibri НЕ является</h3>
+          <ul>
+            <li>Не является облачным сервисом, биржей или сетевым клиентом</li>
+            <li>Не подключается к живым сетям и не передаёт данные наружу</li>
+            <li>Не обещает и не гарантирует находок или финансовой выгоды (поставляется «как есть»)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING EN -->
+    <section id="pricing" data-lang="en">
+      <h2>Honest Platform Pricing</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Platform</th>
+            <th>Access Model</th>
+            <th>Recurring Fees &amp; Ads</th>
+            <th>One-Time Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Android (Google Play)</strong></td>
+            <td>Complete offline engine &amp; embedded dataset</td>
+            <td>Zero subscriptions, zero ads, zero hidden paywalls</td>
+            <td><strong>$1.11 USD base</strong> (regional Google Play pricing applies)</td>
+          </tr>
+          <tr>
+            <td><strong>iOS / Web</strong></td>
+            <td>Not applicable</td>
+            <td>—</td>
+            <td>Android-exclusive (<code>com.colibrilabs.colibri</code>)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- PRICING RU -->
+    <section id="pricing-ru" data-lang="ru">
+      <h2>Честная цена без подписок</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Платформа</th>
+            <th>Модель доступа</th>
+            <th>Подписки и реклама</th>
+            <th>Разовая стоимость</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Android (Google Play)</strong></td>
+            <td>Полный офлайн-движок и встроенная база</td>
+            <td>Ноль подписок, ноль рекламы, ноль скрытых платежей</td>
+            <td><strong>$1.11 USD (базовая)</strong> — региональная цена Google Play</td>
+          </tr>
+          <tr>
+            <td><strong>iOS / Web</strong></td>
+            <td>Не выпускается</td>
+            <td>—</td>
+            <td>Эксклюзивно для Android (<code>com.colibrilabs.colibri</code>)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- FAQ EN -->
+    <section id="faq" data-lang="en">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <h3>Does Colibri require an internet connection?</h3>
+        <p>No. Once installed from Google Play, Colibri operates 100% offline. All generation, formatting, and reference comparisons happen locally on your Android device.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Does the app collect any personal or device data?</h3>
+        <p>No. Colibri has no user accounts, no cloud backend, no advertising SDKs, and no telemetry. Nothing leaves your smartphone.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Why can Colibri run in the background?</h3>
+        <p>When computation is active, Android allows Colibri to maintain a local foreground/background process so your analytical session is not interrupted when you switch apps or lock the screen. No network traffic is used.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Are there any monthly subscriptions?</h3>
+        <p>Never. Colibri is a single one-time purchase via Google Play Billing with zero recurring charges.</p>
+      </div>
+    </section>
+
+    <!-- FAQ RU -->
+    <section id="faq-ru" data-lang="ru">
+      <h2>Частые вопросы (FAQ)</h2>
+      <div class="faq-item">
+        <h3>Нужен ли интернет для работы Colibri?</h3>
+        <p>Нет. После установки из Google Play приложение работает на 100% офлайн. Генерация, преобразование форматов и сверка с встроенной базой выполняются исключительно на вашем телефоне.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Собирает ли приложение личные данные?</h3>
+        <p>Нет. В Colibri нет аккаунтов, облачных серверов, рекламных модулей и телеметрии. Никакая информация не покидает ваше устройство.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Зачем приложению работа в фоновом режиме?</h3>
+        <p>Во время активных вычислений Colibri может продолжать локальную работу в фоне, чтобы процесс не обрывался при блокировке экрана или переключении между приложениями. Интернет при этом не используется.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Есть ли внутри ежемесячные подписки или платные функции?</h3>
+        <p>Нет. Приложение приобретается один раз через официальный Google Play Billing — без подписок, рекламы и доплат.</p>
+      </div>
+    </section>
+
+    <!-- LEGAL DOCUMENTS (ALL ANCHORS ALWAYS IN DOM FOR DIRECT LINKS & COMPLIANCE REVIEWERS) -->
+    <section id="legal">
+      <h2 data-lang="en">Privacy Policy &amp; Terms of Use</h2>
+      <h2 data-lang="ru">Политика конфиденциальности и Условия использования</h2>
+
+      <div class="legal-grid">
+        <div class="legal-box" id="privacy">
+          <h3>Privacy Policy (EN) — Colibri</h3>
+          <p><strong>Effective Date:</strong> December 2025 · <strong>Package:</strong> <code>com.colibrilabs.colibri</code></p>
+          <ul>
+            <li><strong>Zero Data Collection:</strong> Colibri does not collect, store, share, or transmit personal data, device identifiers, usage analytics, location, contacts, or media files.</li>
+            <li><strong>100% Offline Operation:</strong> All data generation and reference set lookups happen strictly locally on your device using an immutable embedded dataset.</li>
+            <li><strong>Local Output Only:</strong> Any detected pattern matches are logged solely to a local file (<code>MATCHES</code>) inside app storage under your control.</li>
+            <li><strong>Billing:</strong> Purchases are processed directly by Google Play Billing under Google's standard privacy practices; Colibri Labs never receives your payment card details.</li>
+          </ul>
+          <p>Full Markdown file in repository: <a href="https://github.com/blackpirat888/Colibri/blob/main/PRIVACY.md">PRIVACY.md</a></p>
+        </div>
+
+        <div class="legal-box" id="privacy-ru">
+          <h3>Политика конфиденциальности (RU) — Colibri</h3>
+          <p><strong>Дата вступления в силу:</strong> Декабрь 2025 · <strong>Пакет:</strong> <code>com.colibrilabs.colibri</code></p>
+          <ul>
+            <li><strong>Нулевой сбор данных:</strong> Colibri не собирает, не хранит и не передаёт персональные данные, идентификаторы устройства, геолокацию, контакты или файлы пользователя.</li>
+            <li><strong>100% автономная работа:</strong> Все вычисления и сверка с встроенным эталонным набором происходят исключительно локально на устройстве без доступа к сети.</li>
+            <li><strong>Локальный журнал:</strong> Любые обнаруженные совпадения записываются только в локальный файл (<code>MATCHES</code>) во внутренней памяти приложения.</li>
+            <li><strong>Оплата:</strong> Покупка обрабатывается напрямую системой Google Play Billing; разработчик не имеет доступа к платёжным реквизитам пользователя.</li>
+          </ul>
+        </div>
+
+        <div class="legal-box" id="terms">
+          <h3>Terms of Use (EN) — Colibri</h3>
+          <ul>
+            <li><strong>Educational &amp; Analytical Purpose:</strong> Colibri is provided strictly as an educational and analytical offline utility for exploring historical data structures (2009–2012).</li>
+            <li><strong>"As Is" Disclaimer:</strong> The software is provided "as is" without warranties of any kind. Colibri Labs makes no representations or guarantees regarding computational outcomes or suitability for any specific purpose.</li>
+            <li><strong>User Responsibility:</strong> Users are solely responsible for complying with applicable local laws and regulations when using the software.</li>
+            <li><strong>Background Processing:</strong> While active, Colibri may run local computations in the background without utilizing network resources.</li>
+          </ul>
+          <p>Full Markdown file in repository: <a href="https://github.com/blackpirat888/Colibri/blob/main/TERMS.md">TERMS.md</a></p>
+        </div>
+
+        <div class="legal-box" id="terms-ru">
+          <h3>Условия использования (RU) — Colibri</h3>
+          <ul>
+            <li><strong>Назначение:</strong> Colibri предназначен исключительно для образовательного и аналитического исследования исторических структур данных (2009–2012 гг.) в автономной среде.</li>
+            <li><strong>Отказ от гарантий («Как есть»):</strong> Приложение предоставляется по принципу «as is» без каких-либо прямых или косвенных гарантий результата. Разработчик не несёт ответственности за последствия использования или неправомерного применения ПО.</li>
+            <li><strong>Ответственность пользователя:</strong> Пользователь самостоятельно отвечает за соблюдение применимого законодательства своей страны.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>Colibri Labs</strong> · Dmitriy Popov · Uralsk, Republic of Kazakhstan</p>
+      <p style="margin-top:6px;">
+        Support: <a href="mailto:blackpirat888@gmail.com">blackpirat888@gmail.com</a> ·
+        <a href="https://github.com/blackpirat888/Colibri">GitHub Repository</a> ·
+        <a href="https://play.google.com/store/apps/details?id=com.colibrilabs.colibri">Google Play</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      if (lang === 'ru') {
+        document.body.classList.add('lang-ru');
+        document.documentElement.lang = 'ru';
+        document.getElementById('btn-ru').classList.add('active');
+        document.getElementById('btn-en').classList.remove('active');
+      } else {
+        document.body.classList.remove('lang-ru');
+        document.documentElement.lang = 'en';
+        document.getElementById('btn-en').classList.add('active');
+        document.getElementById('btn-ru').classList.remove('active');
+      }
+      try { localStorage.setItem('colibri_lang', lang); } catch (e) {}
+    }
+
+    (function initLang() {
+      var hash = window.location.hash || '';
+      if (hash.indexOf('-ru') !== -1) {
+        setLang('ru');
+        return;
+      }
+      try {
+        var saved = localStorage.getItem('colibri_lang');
+        if (saved === 'ru' || saved === 'en') {
+          setLang(saved);
+          return;
+        }
+      } catch (e) {}
+      var navLang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+      if (navLang.indexOf('ru') === 0 || navLang.indexOf('kk') === 0 || navLang.indexOf('uk') === 0 || navLang.indexOf('be') === 0) {
+        setLang('ru');
+      }
+    })();
+  </script>
+</body>
+</html>
