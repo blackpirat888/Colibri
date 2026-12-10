@@ -184,7 +184,7 @@
       justify-content: center;
       gap: 14px;
       flex-wrap: wrap;
-      margin-bottom: 18px;
+      margin-bottom: 14px;
     }
 
     .btn-primary {
@@ -220,6 +220,41 @@
     .btn-secondary:hover {
       background: #172033;
       text-decoration: none;
+    }
+
+    .social-row {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .btn-social {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(17, 24, 39, 0.75);
+      border: 1px solid rgba(224, 184, 76, 0.24);
+      color: var(--gold-light);
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: all 0.18s ease;
+    }
+
+    .btn-social:hover {
+      background: rgba(224, 184, 76, 0.14);
+      border-color: var(--gold);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    .btn-social svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
     }
 
     .meta-note {
@@ -365,7 +400,6 @@
     span[data-lang="en"], a[data-lang="en"] { display: inline; }
     span[data-lang="ru"], a[data-lang="ru"] { display: none; }
 
-    /* Keep anchor legal targets accessible if jumped to directly */
     .legal-grid {
       display: grid;
       grid-template-columns: 1fr;
@@ -383,11 +417,11 @@
       </div>
       <div class="nav-links">
         <a href="#features" data-lang="en">Features</a>
-        <a href="#features" data-lang="ru">Возможности</a>
+        <a href="#features-ru" data-lang="ru">Возможности</a>
         <a href="#pricing" data-lang="en">Pricing</a>
-        <a href="#pricing" data-lang="ru">Цена</a>
+        <a href="#pricing-ru" data-lang="ru">Цена</a>
         <a href="#faq" data-lang="en">FAQ</a>
-        <a href="#faq" data-lang="ru">Вопросы</a>
+        <a href="#faq-ru" data-lang="ru">Вопросы</a>
         <a href="#privacy" data-lang="en">Privacy</a>
         <a href="#privacy-ru" data-lang="ru">Конфиденциальность</a>
         <a href="#terms" data-lang="en">Terms</a>
@@ -417,6 +451,16 @@
           Smart Store Link (/get/)
         </a>
       </div>
+      <div class="social-row">
+        <a class="btn-social" href="https://www.instagram.com/YOUR_EN_ACCOUNT/" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          <span>Instagram (EN)</span>
+        </a>
+        <a class="btn-social" href="https://www.instagram.com/YOUR_RU_ACCOUNT/" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          <span>Instagram (RU)</span>
+        </a>
+      </div>
       <p class="meta-note">Package ID: <code>com.colibrilabs.colibri</code> · One-time purchase ($1.11 USD base) · No ads, no accounts</p>
     </section>
 
@@ -434,6 +478,16 @@
         </a>
         <a class="btn-secondary" href="./get/">
           Быстрая ссылка (/get/)
+        </a>
+      </div>
+      <div class="social-row">
+        <a class="btn-social" href="https://www.instagram.com/YOUR_EN_ACCOUNT/" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          <span>Instagram (EN)</span>
+        </a>
+        <a class="btn-social" href="https://www.instagram.com/YOUR_RU_ACCOUNT/" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          <span>Instagram (RU)</span>
         </a>
       </div>
       <p class="meta-note">Пакет: <code>com.colibrilabs.colibri</code> · Разовая покупка ($1.11 USD базовая цена) · Без рекламы и регистрации</p>
@@ -523,14 +577,14 @@
           <tr>
             <th>Platform</th>
             <th>Access Model</th>
-            <th>Recurring Fees &amp; Ads</th>
+            <th>Recurring Fees & Ads</th>
             <th>One-Time Price</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td><strong>Android (Google Play)</strong></td>
-            <td>Complete offline engine &amp; embedded dataset</td>
+            <td>Complete offline engine & embedded dataset</td>
             <td>Zero subscriptions, zero ads, zero hidden paywalls</td>
             <td><strong>$1.11 USD base</strong> (regional Google Play pricing applies)</td>
           </tr>
@@ -615,9 +669,9 @@
       </div>
     </section>
 
-    <!-- LEGAL DOCUMENTS (ALL ANCHORS ALWAYS IN DOM FOR DIRECT LINKS & COMPLIANCE REVIEWERS) -->
+    <!-- LEGAL DOCUMENTS -->
     <section id="legal">
-      <h2 data-lang="en">Privacy Policy &amp; Terms of Use</h2>
+      <h2 data-lang="en">Privacy Policy & Terms of Use</h2>
       <h2 data-lang="ru">Политика конфиденциальности и Условия использования</h2>
 
       <div class="legal-grid">
@@ -647,7 +701,7 @@
         <div class="legal-box" id="terms">
           <h3>Terms of Use (EN) — Colibri</h3>
           <ul>
-            <li><strong>Educational &amp; Analytical Purpose:</strong> Colibri is provided strictly as an educational and analytical offline utility for exploring historical data structures (2009–2012).</li>
+            <li><strong>Educational & Analytical Purpose:</strong> Colibri is provided strictly as an educational and analytical offline utility for exploring historical data structures (2009–2012).</li>
             <li><strong>"As Is" Disclaimer:</strong> The software is provided "as is" without warranties of any kind. Colibri Labs makes no representations or guarantees regarding computational outcomes or suitability for any specific purpose.</li>
             <li><strong>User Responsibility:</strong> Users are solely responsible for complying with applicable local laws and regulations when using the software.</li>
             <li><strong>Background Processing:</strong> While active, Colibri may run local computations in the background without utilizing network resources.</li>
@@ -673,7 +727,9 @@
       <p style="margin-top:6px;">
         Support: <a href="mailto:blackpirat888@gmail.com">blackpirat888@gmail.com</a> ·
         <a href="https://github.com/blackpirat888/Colibri">GitHub Repository</a> ·
-        <a href="https://play.google.com/store/apps/details?id=com.colibrilabs.colibri">Google Play</a>
+        <a href="https://play.google.com/store/apps/details?id=com.colibrilabs.colibri">Google Play</a> ·
+        <a href="https://www.instagram.com/YOUR_EN_ACCOUNT/" target="_blank" rel="noopener noreferrer">Instagram EN</a> ·
+        <a href="https://www.instagram.com/YOUR_RU_ACCOUNT/" target="_blank" rel="noopener noreferrer">Instagram RU</a>
       </p>
     </div>
   </footer>
@@ -691,7 +747,6 @@
         document.getElementById('btn-en').classList.add('active');
         document.getElementById('btn-ru').classList.remove('active');
       }
-      try { localStorage.setItem('colibri_lang', lang); } catch (e) {}
     }
 
     (function initLang() {
@@ -700,17 +755,8 @@
         setLang('ru');
         return;
       }
-      try {
-        var saved = localStorage.getItem('colibri_lang');
-        if (saved === 'ru' || saved === 'en') {
-          setLang(saved);
-          return;
-        }
-      } catch (e) {}
-      var navLang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
-      if (navLang.indexOf('ru') === 0 || navLang.indexOf('kk') === 0 || navLang.indexOf('uk') === 0 || navLang.indexOf('be') === 0) {
-        setLang('ru');
-      }
+      // Strict English default for all visitors regardless of browser/OS locale
+      setLang('en');
     })();
   </script>
 </body>
