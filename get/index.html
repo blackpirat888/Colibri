@@ -89,6 +89,10 @@
       text-decoration: none;
       margin-bottom: 12px;
       box-shadow: 0 8px 24px rgba(212, 175, 55, 0.24);
+      transition: transform 0.15s ease;
+    }
+    .btn-play:hover {
+      transform: translateY(-1px);
     }
     .btn-outline {
       display: block;
@@ -103,9 +107,45 @@
       text-decoration: none;
       cursor: pointer;
       margin-bottom: 10px;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(224, 184, 76, 0.35);
+    }
+    .ig-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 2px;
+      margin-bottom: 4px;
+    }
+    .btn-ig {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      background: rgba(224, 184, 76, 0.07);
+      color: var(--gold-light);
+      border: 1px solid rgba(224, 184, 76, 0.24);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 10px 12px;
+      border-radius: 12px;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+    .btn-ig:hover {
+      background: rgba(224, 184, 76, 0.15);
+      border-color: var(--gold);
+    }
+    .btn-ig svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
     }
     .facts {
-      margin: 18px 0;
+      margin: 16px 0 18px;
       padding: 14px;
       border-radius: 12px;
       background: rgba(9, 13, 22, 0.55);
@@ -131,10 +171,16 @@
     .lang-link {
       background: none;
       border: none;
-      color: var(--gold-light);
+      color: var(--muted);
       cursor: pointer;
       font-weight: 600;
       font-size: 0.82rem;
+      transition: color 0.15s ease;
+    }
+    .lang-link.active {
+      color: var(--gold-light);
+      text-decoration: underline;
+      text-underline-offset: 3px;
     }
   </style>
 </head>
@@ -148,7 +194,7 @@
     <p class="device-note" id="ios-note"></p>
 
     <a class="btn-play" id="play-btn" href="https://play.google.com/store/apps/details?id=com.colibrilabs.colibri" rel="noopener">
-      Open in Google Play
+      Get Colibri on Google Play
     </a>
 
     <button class="btn-outline" id="copy-btn" type="button" onclick="copyPlayLink()">
@@ -156,8 +202,19 @@
     </button>
 
     <a class="btn-outline" id="docs-btn" href="../">
-      Official Website, FAQ &amp; Privacy
+      Official Website, FAQ & Privacy
     </a>
+
+    <div class="ig-grid">
+      <a class="btn-ig" href="https://www.instagram.com/YOUR_EN_ACCOUNT/" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        <span>Instagram EN</span>
+      </a>
+      <a class="btn-ig" href="https://www.instagram.com/YOUR_RU_ACCOUNT/" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        <span>Instagram RU</span>
+      </a>
+    </div>
 
     <div class="facts" id="facts">
       • 100% offline execution on your smartphone<br/>
@@ -166,9 +223,9 @@
     </div>
 
     <div class="lang-row">
-      <button class="lang-link" onclick="applyLang('en')">English</button>
+      <button class="lang-link active" id="link-en" onclick="applyLang('en')">English</button>
       <span>·</span>
-      <button class="lang-link" onclick="applyLang('ru')">Русский</button>
+      <button class="lang-link" id="link-ru" onclick="applyLang('ru')">Русский</button>
     </div>
   </div>
 
@@ -210,6 +267,9 @@
       document.getElementById("docs-btn").textContent = t.docsBtn;
       document.getElementById("facts").innerHTML = t.facts;
       document.getElementById("ios-note").textContent = t.nonAndroid;
+
+      document.getElementById("link-en").classList.toggle("active", currentLang === "en");
+      document.getElementById("link-ru").classList.toggle("active", currentLang === "ru");
     }
 
     function copyPlayLink() {
@@ -235,12 +295,8 @@
         document.getElementById("play-btn").href = finalUrl;
       }
 
-      var navLang = (navigator.language || navigator.userLanguage || "en").toLowerCase();
-      if (navLang.indexOf("ru") === 0 || navLang.indexOf("kk") === 0 || navLang.indexOf("uk") === 0 || navLang.indexOf("be") === 0) {
-        applyLang("ru");
-      } else {
-        applyLang("en");
-      }
+      // Strict English default regardless of OS/browser language
+      applyLang("en");
 
       if (!isAndroid && isIOS) {
         document.getElementById("ios-note").style.display = "block";
