@@ -230,7 +230,8 @@
   </div>
 
   <script>
-    var PLAY_WEB = "https://play.google.com/store/apps/details?id=com.colibrilabs.colibri";
+    var PKG = "com.colibrilabs.colibri";
+    var PLAY_WEB = "https://play.google.com/store/apps/details?id=" + PKG;
     var currentLang = "en";
 
     var COPY = {
@@ -282,18 +283,26 @@
       }
     }
 
+    function buildPlayTarget(isAndroid, queryString) {
+      var extra = (queryString && queryString.length > 1) ? "&" + queryString.substring(1) : "";
+      var webUrl = PLAY_WEB + extra;
+      if (!isAndroid) {
+        return webUrl;
+      }
+      // Force native Google Play Store app launch out of Instagram/Facebook WebView on Android
+      var referrerParam = extra ? "&referrer=" + encodeURIComponent(queryString.substring(1)) : "";
+      return "intent://details?id=" + PKG + referrerParam +
+        "#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=" +
+        encodeURIComponent(webUrl) + ";end";
+    }
+
     (function init() {
       var ua = navigator.userAgent || "";
       var isAndroid = /Android/i.test(ua);
       var isIOS = /iPhone|iPad|iPod/i.test(ua);
 
-      // Preserve UTM parameters if passed from Instagram / Meta Ads
-      var qs = window.location.search;
-      if (qs && qs.length > 1) {
-        var extra = qs.substring(1);
-        var finalUrl = PLAY_WEB + "&" + extra;
-        document.getElementById("play-btn").href = finalUrl;
-      }
+      var targetHref = buildPlayTarget(isAndroid, window.location.search);
+      document.getElementById("play-btn").href = targetHref;
 
       // Strict English default regardless of OS/browser language
       applyLang("en");
