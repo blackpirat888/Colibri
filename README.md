@@ -1,39 +1,61 @@
-# Colibri — Offline Structural Pattern Analysis Utility (Android)
+# ✦ Colibri — Offline 256-Bit Structural Pattern Research Engine
 
-Official public documentation, smart store router, FAQ, and legal repository for **Colibri** (`com.colibrilabs.colibri`) by **Colibri Labs**.
+**Air-Gapped On-Device Execution · Zero Network Permissions · Compressed, Uncompressed & X-Only Formats · Embedded Historical Dataset**  
+*100% Offline Android Research Utility · Zero Ads · Zero Cloud · One-Time Purchase · Engineered by Colibri Labs*
 
-- **Website & FAQ (EN / RU):** https://blackpirat888.github.io/Colibri/
-- **Bio & Store Router (`/get/`):** https://blackpirat888.github.io/Colibri/get/
-- **Google Play:** https://play.google.com/store/apps/details?id=com.colibrilabs.colibri
+<p align="center">
+  <a href="https://blackpirat888.github.io/Colibri/">
+    <img src="./assets/og-cover.png" alt="Colibri — Offline 256-Bit Structural Pattern Research Engine" width="100%" />
+  </a>
+</p>
 
----
-
-## What Colibri Does (and Does Not Do)
-
-Colibri is a lightweight, self-contained Android utility engineered for offline structural pattern analysis across early-era datasets (2009–2012) using an immutable, read-only on-device reference set:
-
-1. **Local Byte Generation** — Generates randomized byte-like sequences directly on your device in an isolated memory space.
-2. **Multi-Format Binary Processing** — Evaluates legacy and modern structural formats (`compressed`, `uncompressed`, and `x-only` representations) at native speed.
-3. **Read-Only Reference Matching & Local Logging** — Compares computed digests against an embedded reference dataset (~3.7M entries) and writes any detected structural matches exclusively to a local on-device file (`MATCHES`).
-
-**Colibri is NOT** a cloud service, network client, financial investment product, or live-network tool. It does not connect to external servers, interact with live networks, or guarantee any external outcomes.
+<p>
+  <a href="https://blackpirat888.github.io/Colibri/get/"><img src="https://img.shields.io/badge/GOOGLE_PLAY-AVAILABLE_NOW-E5C158?style=for-the-badge&logo=googleplay&logoColor=111615&labelColor=111615" alt="Get Colibri on Google Play" /></a>
+  <a href="https://blackpirat888.github.io/Colibri/"><img src="https://img.shields.io/badge/PROJECT_SITE-COLIBRI_ENGINE-10B981?style=for-the-badge&labelColor=111615" alt="Colibri Official Page" /></a>
+  <a href="https://blackpirat888.github.io/"><img src="https://img.shields.io/badge/COLIBRI_LABS-ALL_APPS-52A89E?style=for-the-badge&labelColor=111615" alt="Colibri Labs All Apps" /></a>
+  <a href="https://blackpirat888.github.io/Colibri/#privacy"><img src="https://img.shields.io/badge/LEGAL-PRIVACY_%26_TERMS-243D33?style=for-the-badge&labelColor=111615" alt="Privacy Policy & Terms" /></a>
+</p>
 
 ---
 
-## Honest Platform Pricing (One-Time Purchase, Zero Recurring Fees)
+### Ecosystem & Store Links
 
-| Platform | Model | Subscriptions & Ads | Base Price |
+| Product | Platform | Status | Direct Link |
 | :--- | :--- | :--- | :--- |
-| **Android** (`Google Play`) | Full offline access upon download | Zero ads, zero subscriptions, zero in-app upsells | **$1.11 USD** base (regional Google Play Billing applies) |
-| **iOS / Desktop** | Not currently available | — | Android-only (`Android 8.0+`) |
+| **Colibri Structural Pattern Engine** | Android (`com.colibrilabs.colibri`) | 🟢 **Live on Google Play** *(One-time purchase)* | [Get App (`/Colibri/get/`)](https://blackpirat888.github.io/Colibri/get/) |
+| **Official Colibri Product & Legal Page** | Overview, Specs, Privacy & Terms (`EN` / `RU`) | 🟢 **Live** | [https://blackpirat888.github.io/Colibri/](https://blackpirat888.github.io/Colibri/) |
 
 ---
 
-## Security, Privacy & Legal Links
+### What Colibri Solves for Offline Cryptographic & Structural Pattern Study
 
-- **100% Offline Execution:** Zero internet permissions required for core analysis; no telemetry, analytics SDKs, or cloud transmissions.
-- **No Account or Personal Data:** Runs immediately without registration, login, contacts, media, or location access.
-- **Background Continuity:** Optional foreground/background computation keeps local on-device processing active without network usage.
-- **Privacy Policy (EN / RU):** [Web #privacy](https://blackpirat888.github.io/Colibri/#privacy) · [Web #privacy-ru](https://blackpirat888.github.io/Colibri/#privacy-ru) · [PRIVACY.md](./PRIVACY.md)
-- **Terms of Use (EN / RU):** [Web #terms](https://blackpirat888.github.io/Colibri/#terms) · [Web #terms-ru](https://blackpirat888.github.io/Colibri/#terms-ru) · [TERMS.md](./TERMS.md)
-- **Publisher & Support:** Colibri Labs (Dmitriy Popov, Uralsk, Republic of Kazakhstan) — [blackpirat888@gmail.com](mailto:blackpirat888@gmail.com)
+| Module | Core Capability | Air-Gapped Technical Precision |
+| :--- | :--- | :--- |
+| **1. Zero-Network 256-Bit Evaluation** | Inspect and evaluate 256-bit key structures, entropy distributions, and public-key representations completely offline. | Android manifest declares **zero `INTERNET` permission** — the binary physically cannot open a network socket or transmit inputs. |
+| **2. Multi-Format Structural Parser** | Supports **Compressed (`33-byte`)**, **Uncompressed (`65-byte`)**, and **Taproot X-Only (`32-byte`)** hexadecimal representations. | Deterministic local bit-level inspection and structural verification running natively on ARM64 mobile hardware. |
+| **3. Embedded Read-Only Reference Dataset** | Compare test vectors locally against an immutable, read-only historical structural dataset bundled inside the app package. | Zero external API queries, zero telemetry, zero ads, and no wallet/custody functionality (strictly an educational & structural analysis utility). |
+
+---
+
+### Privacy, Air-Gapped Architecture & Русская справка
+
+- **True Zero-Network Architecture:** Colibri requests no internet permission, creates no account, and transmits zero bytes off your device. It is an educational and structural research tool (not a cryptocurrency wallet, custodian, or financial service).
+- **По-русски:** **Colibri** — высокоскоростной полностью автономный Android-движок исследования 256-битных криптографических структур (форматы `compressed`, `uncompressed`, `x-only`) со встроенной неизменяемой справочной базой. Приложение **не запрашивает разрешение на доступ в Интернет**, не содержит рекламы, трекеров и подписок.
+
+<details>
+<summary><kbd>🔒 &nbsp; Privacy Policy & Terms Summary — Colibri (EN / RU)</kbd></summary>
+
+- **Full Canonical Legal Text (EN / RU):** [https://blackpirat888.github.io/Colibri/#privacy](https://blackpirat888.github.io/Colibri/#privacy)
+- **Data Collected by Developer:** None (`0` network permissions in AndroidManifest).
+- **Educational Scope:** Provided strictly "AS IS" for structural pattern research and educational inspection; not a financial, investment, or key-custody service.
+
+</details>
+
+---
+
+### Support & Colibri Labs Ecosystem
+
+- **Colibri Labs Studio Hub (All Apps ↗):** [https://blackpirat888.github.io/](https://blackpirat888.github.io/)
+- **Developer Support:** [blackpirat888@gmail.com](mailto:blackpirat888@gmail.com)
+
+© 2026–2027 **Colibri Labs**. All rights reserved.
