@@ -3,184 +3,88 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Get Colibri — Official Google Play Download</title>
+  <title>Get Colibri — Official Google Play Download | Colibri Labs</title>
   <meta name="description" content="Download Colibri on Google Play — 100% offline Android utility for structural pattern analysis. One click, endless opportunities." />
   <link rel="canonical" href="https://blackpirat888.github.io/Colibri/get/" />
   <meta name="theme-color" content="#090D16" />
   <style>
     :root {
-      --bg: #090d16;
-      --card: #111827;
-      --border: rgba(224, 184, 76, 0.28);
-      --gold: #e0b84c;
-      --gold-light: #f6dc8b;
-      --text: #f9fafb;
-      --muted: #9ca3af;
+      --bg: #090d16; --card: #111827; --border: rgba(224, 184, 76, 0.28);
+      --gold: #e0b84c; --gold-light: #f6dc8b; --text: #f9fafb; --muted: #9ca3af;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Noto Sans CJK SC", "Noto Sans CJK JP", "Noto Sans CJK KR", sans-serif;
       background: radial-gradient(circle at 50% 0%, #17223b 0%, var(--bg) 60%);
-      color: var(--text);
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
+      color: var(--text); min-height: 100vh;
+      display: flex; align-items: center; justify-content: center; padding: 20px;
     }
     .box {
-      width: 100%;
-      max-width: 440px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 32px 26px;
-      text-align: center;
+      width: 100%; max-width: 455px; background: var(--card); border: 1px solid var(--border);
+      border-radius: 22px; padding: 30px 24px; text-align: center;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
     }
     .logo {
-      width: 64px;
-      height: 64px;
-      margin: 0 auto 16px;
-      border-radius: 18px;
+      width: 64px; height: 64px; margin: 0 auto 14px; border-radius: 18px;
       background: linear-gradient(135deg, #f6dc8b 0%, #b8891e 100%);
-      color: #090d16;
-      font-size: 1.9rem;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      color: #090d16; font-size: 1.9rem; font-weight: 800;
+      display: flex; align-items: center; justify-content: center;
       box-shadow: 0 8px 24px rgba(224, 184, 76, 0.28);
     }
     .badge {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 600;
-      color: var(--gold-light);
-      background: rgba(224, 184, 76, 0.12);
-      border: 1px solid var(--border);
-      padding: 4px 11px;
-      border-radius: 999px;
-      margin-bottom: 12px;
-      letter-spacing: 0.03em;
+      display: inline-block; font-size: 0.75rem; font-weight: 600; color: var(--gold-light);
+      background: rgba(224, 184, 76, 0.12); border: 1px solid var(--border);
+      padding: 4px 11px; border-radius: 999px; margin-bottom: 12px; letter-spacing: 0.03em;
     }
     h1 {
-      font-size: 1.75rem;
-      margin-bottom: 6px;
+      font-size: 1.75rem; margin-bottom: 6px;
       background: linear-gradient(180deg, #fff6d6 0%, #d4af37 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
-    .tagline {
-      color: var(--muted);
-      font-size: 0.96rem;
-      margin-bottom: 22px;
-      line-height: 1.5;
-    }
+    .tagline { color: var(--muted); font-size: 0.95rem; margin-bottom: 20px; line-height: 1.5; }
     .btn-play {
-      display: block;
-      width: 100%;
+      display: block; width: 100%;
       background: linear-gradient(135deg, #f6dc8b 0%, #c8982a 100%);
-      color: #090d16;
-      font-weight: 700;
-      font-size: 1.03rem;
-      padding: 15px 20px;
-      border-radius: 14px;
-      text-decoration: none;
-      margin-bottom: 12px;
-      box-shadow: 0 8px 24px rgba(212, 175, 55, 0.24);
-      transition: transform 0.15s ease;
+      color: #090d16; font-weight: 700; font-size: 1.02rem; padding: 15px 20px;
+      border-radius: 14px; text-decoration: none; margin-bottom: 10px;
+      box-shadow: 0 8px 24px rgba(212, 175, 55, 0.24); transition: transform 0.15s ease;
     }
-    .btn-play:hover {
-      transform: translateY(-1px);
-    }
+    .btn-play:hover { transform: translateY(-1px); }
     .btn-outline {
-      display: block;
-      width: 100%;
-      background: rgba(255, 255, 255, 0.04);
-      color: var(--text);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      font-weight: 600;
-      font-size: 0.92rem;
-      padding: 12px 18px;
-      border-radius: 12px;
-      text-decoration: none;
-      cursor: pointer;
-      margin-bottom: 10px;
-      transition: background 0.15s ease, border-color 0.15s ease;
+      display: block; width: 100%; background: rgba(255, 255, 255, 0.04); color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.12); font-weight: 600; font-size: 0.91rem;
+      padding: 11px 18px; border-radius: 12px; text-decoration: none; cursor: pointer;
+      margin-bottom: 9px; transition: background 0.15s ease, border-color 0.15s ease;
     }
-    .btn-outline:hover {
-      background: rgba(255, 255, 255, 0.08);
-      border-color: rgba(224, 184, 76, 0.35);
-    }
-    .ig-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin-top: 2px;
-      margin-bottom: 4px;
-    }
+    .btn-outline:hover { background: rgba(255, 255, 255, 0.08); border-color: rgba(224, 184, 76, 0.35); }
+    .ig-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 2px; margin-bottom: 4px; }
     .btn-ig {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 7px;
-      background: rgba(224, 184, 76, 0.07);
-      color: var(--gold-light);
-      border: 1px solid rgba(224, 184, 76, 0.24);
-      font-weight: 600;
-      font-size: 0.85rem;
-      padding: 10px 12px;
-      border-radius: 12px;
-      text-decoration: none;
-      transition: all 0.15s ease;
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      background: rgba(224, 184, 76, 0.07); color: var(--gold-light);
+      border: 1px solid rgba(224, 184, 76, 0.24); font-weight: 600; font-size: 0.84rem;
+      padding: 10px 12px; border-radius: 12px; text-decoration: none; transition: all 0.15s ease;
     }
-    .btn-ig:hover {
-      background: rgba(224, 184, 76, 0.15);
-      border-color: var(--gold);
-    }
-    .btn-ig svg {
-      width: 15px;
-      height: 15px;
-      flex-shrink: 0;
-    }
+    .btn-ig:hover { background: rgba(224, 184, 76, 0.15); border-color: var(--gold); }
+    .btn-ig svg { width: 15px; height: 15px; flex-shrink: 0; }
     .facts {
-      margin: 16px 0 18px;
-      padding: 14px;
-      border-radius: 12px;
-      background: rgba(9, 13, 22, 0.55);
-      font-size: 0.84rem;
-      color: var(--muted);
-      line-height: 1.55;
-      text-align: left;
+      margin: 15px 0 16px; padding: 14px; border-radius: 12px;
+      background: rgba(9, 13, 22, 0.55); font-size: 0.84rem; color: var(--muted);
+      line-height: 1.55; text-align: left;
     }
-    .device-note {
-      font-size: 0.8rem;
-      color: var(--gold-light);
-      margin-bottom: 14px;
-      display: none;
-    }
+    .device-note { font-size: 0.8rem; color: var(--gold-light); margin-bottom: 14px; display: none; }
     .lang-row {
-      margin-top: 14px;
-      display: flex;
-      justify-content: center;
-      gap: 12px;
-      font-size: 0.82rem;
-      color: var(--muted);
+      margin-top: 12px; display: flex; justify-content: center; flex-wrap: wrap;
+      gap: 6px; font-size: 0.8rem; color: var(--muted);
     }
     .lang-link {
-      background: none;
-      border: none;
-      color: var(--muted);
-      cursor: pointer;
-      font-weight: 600;
-      font-size: 0.82rem;
-      transition: color 0.15s ease;
+      background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 999px; padding: 4px 10px;
+      color: var(--muted); cursor: pointer; font-weight: 650; font-size: 0.78rem;
+      transition: all 0.15s ease;
     }
     .lang-link.active {
+      background: rgba(224, 184, 76, 0.18); border-color: var(--gold);
       color: var(--gold-light);
-      text-decoration: underline;
-      text-underline-offset: 3px;
     }
   </style>
 </head>
@@ -190,122 +94,100 @@
     <span class="badge" id="badge">100% OFFLINE · ANDROID</span>
     <h1>Colibri</h1>
     <p class="tagline" id="tagline">One click — endless opportunities. Pure offline on-device structural pattern engine.</p>
-
     <p class="device-note" id="ios-note"></p>
-
-    <a class="btn-play" id="play-btn" href="https://play.google.com/store/apps/details?id=com.colibrilabs.colibri" rel="noopener">
-      Get Colibri on Google Play
-    </a>
-
-    <button class="btn-outline" id="copy-btn" type="button" onclick="copyPlayLink()">
-      Copy Google Play Link
-    </button>
-
-    <a class="btn-outline" id="docs-btn" href="../">
-      Official Website, FAQ & Privacy
-    </a>
-
+    <a class="btn-play" id="play-btn" href="https://play.google.com/store/apps/details?id=com.colibrilabs.colibri" rel="noopener">Get Colibri on Google Play</a>
+    <button class="btn-outline" id="copy-btn" type="button">Copy Google Play Link</button>
+    <a class="btn-outline" id="docs-btn" href="https://blackpirat888.github.io/Colibri/">Official Website, FAQ &amp; Privacy</a>
+    <a class="btn-outline" id="hub-btn" href="https://blackpirat888.github.io/">All Colibri Labs Apps ↗</a>
     <div class="ig-grid">
-      <a class="btn-ig" href="https://www.instagram.com/colibrionyx/" target="_blank" rel="noopener noreferrer">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-        <span>Instagram EN</span>
-      </a>
-      <a class="btn-ig" href="https://www.instagram.com/colibi_onyx/" target="_blank" rel="noopener noreferrer">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-        <span>Instagram RU</span>
-      </a>
+      <a class="btn-ig" href="https://www.instagram.com/colibrionyx/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg><span>Instagram EN</span></a>
+      <a class="btn-ig" href="https://www.instagram.com/colibi_onyx/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg><span>Instagram RU</span></a>
     </div>
-
     <div class="facts" id="facts">
       • 100% offline execution on your smartphone<br/>
       • Embedded read-only dataset (~3.7M entries)<br/>
       • $1.11 one-time purchase — zero ads, zero subscriptions
     </div>
-
     <div class="lang-row">
-      <button class="lang-link active" id="link-en" onclick="applyLang('en')">English</button>
-      <span>·</span>
-      <button class="lang-link" id="link-ru" onclick="applyLang('ru')">Русский</button>
+      <button class="lang-link active" id="link-en" type="button" data-glang="en">EN</button>
+      <button class="lang-link" id="link-ru" type="button" data-glang="ru">RU</button>
+      <button class="lang-link" id="link-de" type="button" data-glang="de">DE</button>
+      <button class="lang-link" id="link-es" type="button" data-glang="es">ES</button>
+      <button class="lang-link" id="link-zh" type="button" data-glang="zh">中文</button>
+      <button class="lang-link" id="link-ja" type="button" data-glang="ja">日本語</button>
+      <button class="lang-link" id="link-ko" type="button" data-glang="ko">한국어</button>
     </div>
   </div>
-
   <script>
-    var PKG = "com.colibrilabs.colibri";
-    var PLAY_WEB = "https://play.google.com/store/apps/details?id=" + PKG;
-    var currentLang = "en";
+    (function() {
+      var PKG = "com.colibrilabs.colibri";
+      var PLAY_WEB = "https://play.google.com/store/apps/details?id=" + PKG;
+      var currentLang = "en";
+      var HL = {"en": "en", "ru": "ru", "de": "de", "es": "es", "zh": "zh-Hans", "ja": "ja", "ko": "ko"};
+      var COPY = {"en": {"badge": "100% OFFLINE · ANDROID", "tagline": "One click — endless opportunities. Pure offline on-device structural pattern engine.", "playBtn": "Get Colibri on Google Play", "copyBtn": "Copy Google Play Link", "copied": "Link Copied!", "docsBtn": "Official Website, FAQ & Privacy", "hubBtn": "All Colibri Labs Apps ↗", "facts": "• 100% offline execution on your smartphone<br/>• Embedded read-only dataset (~3.7M entries)<br/>• $1.11 one-time purchase — zero ads, zero subscriptions", "nonAndroid": "Note: Colibri is built exclusively for Android devices (Google Play).", "docsUrl": "https://blackpirat888.github.io/Colibri/", "hubUrl": "https://blackpirat888.github.io/"}, "ru": {"badge": "100% ОФЛАЙН · ANDROID", "tagline": "Один клик — безграничные возможности. Автономный движок прямо на вашем смартфоне.", "playBtn": "Открыть в Google Play", "copyBtn": "Скопировать ссылку Google Play", "copied": "Ссылка скопирована!", "docsBtn": "Официальный сайт, FAQ и Политика", "hubBtn": "Все приложения Colibri Labs ↗", "facts": "• 100% офлайн-работа без интернета и серверов<br/>• Встроенная база только для чтения (~3,7 млн записей)<br/>• $1.11 один раз — без рекламы и подписок", "nonAndroid": "Обратите внимание: Colibri доступен только для смартфонов Android (Google Play).", "docsUrl": "https://blackpirat888.github.io/Colibri/ru/", "hubUrl": "https://blackpirat888.github.io/ru/"}, "de": {"badge": "100 % OFFLINE · ANDROID", "tagline": "Ein Klick — grenzenlose Möglichkeiten. Reine Offline-Strukturmuster-Engine auf Ihrem Gerät.", "playBtn": "Colibri bei Google Play öffnen", "copyBtn": "Google-Play-Link kopieren", "copied": "Link kopiert!", "docsBtn": "Offizielle Website, FAQ & Datenschutz", "hubBtn": "Alle Apps von Colibri Labs ↗", "facts": "• 100 % Offline-Ausführung auf Ihrem Smartphone<br/>• Eingebetteter Referenzsatz (~3,7 Mio. Einträge)<br/>• $1.11 Einmalkauf — ohne Werbung, ohne Abo", "nonAndroid": "Hinweis: Colibri ist exklusiv für Android-Geräte (Google Play) verfügbar.", "docsUrl": "https://blackpirat888.github.io/Colibri/de/", "hubUrl": "https://blackpirat888.github.io/de/"}, "es": {"badge": "100 % OFFLINE · ANDROID", "tagline": "Un clic — infinitas posibilidades. Motor puro de análisis estructural en su dispositivo.", "playBtn": "Obtener Colibri en Google Play", "copyBtn": "Copiar enlace de Google Play", "copied": "¡Enlace copiado!", "docsBtn": "Sitio oficial, FAQ y Privacidad", "hubBtn": "Todas las apps de Colibri Labs ↗", "facts": "• Ejecución 100 % sin conexión en su smartphone<br/>• Base integrada de solo lectura (~3,7 M de registros)<br/>• Pago único de $1.11 — cero anuncios, cero suscripciones", "nonAndroid": "Nota: Colibri está disponible exclusivamente para dispositivos Android (Google Play).", "docsUrl": "https://blackpirat888.github.io/Colibri/es/", "hubUrl": "https://blackpirat888.github.io/es/"}, "zh": {"badge": "100% 离线运行 · ANDROID", "tagline": "一键启动，无限可能。纯本地设备端 256 位结构模式研究引擎。", "playBtn": "在 Google Play 获取 Colibri", "copyBtn": "复制 Google Play 商店链接", "copied": "链接已复制！", "docsBtn": "官方网站、FAQ 与隐私政策", "hubBtn": "浏览 Colibri Labs 全部应用 ↗", "facts": "• 100% 手机本地离线运行（零网络请求）<br/>• 内置只读历史参考库（约 370 万条记录）<br/>• $1.11 一次性买断 — 无广告、无订阅", "nonAndroid": "提示：Colibri 仅面向 Android 设备（Google Play）提供。", "docsUrl": "https://blackpirat888.github.io/Colibri/zh/", "hubUrl": "https://blackpirat888.github.io/zh/"}, "ja": {"badge": "100% オフライン · ANDROID", "tagline": "ワンクリック、無限の可能性。完全オンデバイスの構造パターン解析エンジン。", "playBtn": "Google Play で Colibri を開く", "copyBtn": "Google Play リンクをコピー", "copied": "コピーしました！", "docsBtn": "公式サイト・FAQ・プライバシー", "hubBtn": "Colibri Labs 全アプリ一覧 ↗", "facts": "• スマートフォン内で 100% オフライン実行<br/>• 読み取り専用データ内蔵（約 370 万件）<br/>• $1.11 買い切り — 広告ゼロ・サブスクゼロ", "nonAndroid": "注: Colibri は Android 端末（Google Play）専用アプリです。", "docsUrl": "https://blackpirat888.github.io/Colibri/ja/", "hubUrl": "https://blackpirat888.github.io/ja/"}, "ko": {"badge": "100% 오프라인 · ANDROID", "tagline": "원클릭, 무한한 가능성. 스마트폰 내장형 순수 오프라인 구조 패턴 엔진.", "playBtn": "Google Play에서 Colibri 다운로드", "copyBtn": "Google Play 링크 복사", "copied": "링크가 복사되었습니다!", "docsBtn": "공식 웹사이트, FAQ 및 개인정보처리방침", "hubBtn": "Colibri Labs 모든 앱 보기 ↗", "facts": "• 스마트폰에서 100% 오프라인 로컬 실행<br/>• 읽기 전용 참조 데이터셋 내장 (약 370만 건)<br/>• $1.11 1회 영구 구매 — 광고·구독 없음", "nonAndroid": "안내: Colibri는 Android 기기(Google Play) 전용으로 출시되었습니다.", "docsUrl": "https://blackpirat888.github.io/Colibri/ko/", "hubUrl": "https://blackpirat888.github.io/ko/"}};
 
-    var COPY = {
-      en: {
-        badge: "100% OFFLINE · ANDROID",
-        tagline: "One click — endless opportunities. Pure offline on-device structural pattern engine.",
-        playBtn: "Get Colibri on Google Play",
-        copyBtn: "Copy Google Play Link",
-        copied: "Link Copied!",
-        docsBtn: "Official Website, FAQ & Privacy",
-        facts: "• 100% offline execution on your smartphone<br/>• Embedded read-only dataset (~3.7M entries)<br/>• $1.11 one-time purchase — zero ads, zero subscriptions",
-        nonAndroid: "Note: Colibri is built exclusively for Android devices (Google Play)."
-      },
-      ru: {
-        badge: "100% ОФЛАЙН · ANDROID",
-        tagline: "Один клик — безграничные возможности. Автономный движок прямо на вашем смартфоне.",
-        playBtn: "Открыть в Google Play",
-        copyBtn: "Скопировать ссылку Google Play",
-        copied: "Ссылка скопирована!",
-        docsBtn: "Официальный сайт, FAQ и Политика",
-        facts: "• 100% офлайн-работа без интернета и серверов<br/>• Встроенная база только для чтения (~3,7 млн записей)<br/>• $1.11 один раз — без рекламы и подписок",
-        nonAndroid: "Обратите внимание: Colibri доступен только для смартфонов Android (Google Play)."
-      }
-    };
-
-    function applyLang(lang) {
-      currentLang = (lang === "ru") ? "ru" : "en";
-      var t = COPY[currentLang];
-      document.documentElement.lang = currentLang;
-      document.getElementById("badge").textContent = t.badge;
-      document.getElementById("tagline").textContent = t.tagline;
-      document.getElementById("play-btn").textContent = t.playBtn;
-      document.getElementById("copy-btn").textContent = t.copyBtn;
-      document.getElementById("docs-btn").textContent = t.docsBtn;
-      document.getElementById("facts").innerHTML = t.facts;
-      document.getElementById("ios-note").textContent = t.nonAndroid;
-
-      document.getElementById("link-en").classList.toggle("active", currentLang === "en");
-      document.getElementById("link-ru").classList.toggle("active", currentLang === "ru");
-    }
-
-    function copyPlayLink() {
-      var t = COPY[currentLang];
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(PLAY_WEB).then(function() {
-          document.getElementById("copy-btn").textContent = t.copied;
-          setTimeout(function() { document.getElementById("copy-btn").textContent = t.copyBtn; }, 2000);
+      function applyLang(lang) {
+        currentLang = COPY[lang] ? lang : "en";
+        var t = COPY[currentLang];
+        document.documentElement.lang = HL[currentLang] || "en";
+        document.getElementById("badge").textContent = t.badge;
+        document.getElementById("tagline").textContent = t.tagline;
+        document.getElementById("play-btn").textContent = t.playBtn;
+        document.getElementById("copy-btn").textContent = t.copyBtn;
+        document.getElementById("docs-btn").textContent = t.docsBtn;
+        document.getElementById("docs-btn").href = t.docsUrl;
+        document.getElementById("hub-btn").textContent = t.hubBtn;
+        document.getElementById("hub-btn").href = t.hubUrl;
+        document.getElementById("facts").innerHTML = t.facts;
+        document.getElementById("ios-note").textContent = t.nonAndroid;
+        document.querySelectorAll("[data-glang]").forEach(function(b) {
+          b.classList.toggle("active", b.dataset.glang === currentLang);
         });
       }
-    }
 
-    function buildPlayTarget(isAndroid, queryString) {
-      var extra = (queryString && queryString.length > 1) ? "&" + queryString.substring(1) : "";
-      var webUrl = PLAY_WEB + extra;
-      if (!isAndroid) {
-        return webUrl;
+      function fallbackCopy(txt) {
+        var ta = document.createElement("textarea");
+        ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand("copy"); } catch (_) {}
+        document.body.removeChild(ta);
       }
-      // Force native Google Play Store app launch out of Instagram/Facebook WebView on Android
-      var referrerParam = extra ? "&referrer=" + encodeURIComponent(queryString.substring(1)) : "";
-      return "intent://details?id=" + PKG + referrerParam +
-        "#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=" +
-        encodeURIComponent(webUrl) + ";end";
-    }
 
-    (function init() {
+      document.getElementById("copy-btn").addEventListener("click", function() {
+        var t = COPY[currentLang];
+        var done = function() {
+          document.getElementById("copy-btn").textContent = t.copied;
+          setTimeout(function() { document.getElementById("copy-btn").textContent = t.copyBtn; }, 2000);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(PLAY_WEB).then(done).catch(function() { fallbackCopy(PLAY_WEB); done(); });
+        } else {
+          fallbackCopy(PLAY_WEB); done();
+        }
+      });
+
+      document.querySelectorAll("[data-glang]").forEach(function(b) {
+        b.addEventListener("click", function() { applyLang(b.dataset.glang); });
+      });
+
       var ua = navigator.userAgent || "";
       var isAndroid = /Android/i.test(ua);
       var isIOS = /iPhone|iPad|iPod/i.test(ua);
+      var qs = window.location.search || "";
+      var extra = (qs.length > 1) ? "&" + qs.substring(1) : "";
+      var webUrl = PLAY_WEB + extra;
+      if (isAndroid) {
+        var referrerParam = extra ? "&referrer=" + encodeURIComponent(qs.substring(1)) : "";
+        document.getElementById("play-btn").href = "intent://details?id=" + PKG + referrerParam +
+          "#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=" +
+          encodeURIComponent(webUrl) + ";end";
+      } else {
+        document.getElementById("play-btn").href = webUrl;
+      }
 
-      var targetHref = buildPlayTarget(isAndroid, window.location.search);
-      document.getElementById("play-btn").href = targetHref;
-
-      // Strict English default regardless of OS/browser language
-      applyLang("en");
+      var qLang = "";
+      try { qLang = (new URLSearchParams(qs).get("lang") || "").split("-")[0].toLowerCase(); } catch (_) {}
+      applyLang(COPY[qLang] ? qLang : "en");
 
       if (!isAndroid && isIOS) {
         document.getElementById("ios-note").style.display = "block";

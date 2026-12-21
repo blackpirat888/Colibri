@@ -15,7 +15,14 @@
 - **Intended Use:** Educational and analytical offline exploration of historical data structures. Provided strictly "as is" with no guarantees of outcomes.
 
 ## Official Links
-- Website & Bilingual Documentation (EN / RU): https://blackpirat888.github.io/Colibri/
+- Official 7-Language Static Documentation:
+  - English: https://blackpirat888.github.io/Colibri/
+  - Russian: https://blackpirat888.github.io/Colibri/ru/
+  - German: https://blackpirat888.github.io/Colibri/de/
+  - Spanish: https://blackpirat888.github.io/Colibri/es/
+  - Simplified Chinese: https://blackpirat888.github.io/Colibri/zh/
+  - Japanese: https://blackpirat888.github.io/Colibri/ja/
+  - Korean: https://blackpirat888.github.io/Colibri/ko/
 - Smart Download & Bio Router: https://blackpirat888.github.io/Colibri/get/
 - Google Play Store: https://play.google.com/store/apps/details?id=com.colibrilabs.colibri
 - GitHub Repository: https://github.com/blackpirat888/Colibri

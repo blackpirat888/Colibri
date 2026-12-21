@@ -3,39 +3,50 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Colibri — Offline Structural Pattern Analysis Utility | Colibri Labs</title>
+  <title>Colibri — Offline 256-Bit Structural Pattern Analysis Utility | Colibri Labs</title>
   <meta name="description" content="Colibri (com.colibrilabs.colibri) is a 100% offline Android utility for analyzing structural patterns in early-era datasets (2009–2012). One-time purchase, zero ads, zero subscriptions." />
   <link rel="canonical" href="https://blackpirat888.github.io/Colibri/" />
+  <link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/Colibri/" />
+  <link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/Colibri/ru/" />
+  <link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/Colibri/de/" />
+  <link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/Colibri/es/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/Colibri/zh/" />
+  <link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/Colibri/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/Colibri/ko/" />
+  <link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/Colibri/" />
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Colibri — One Click, Endless Opportunities" />
-  <meta property="og:description" content="100% offline on-device engine for structural pattern analysis in early-era datasets (2009–2012). Zero ads, zero subscriptions, complete privacy." />
+  <meta property="og:description" content="Colibri (com.colibrilabs.colibri) is a 100% offline Android utility for analyzing structural patterns in early-era datasets (2009–2012). One-time purchase, zero ads, zero subscriptions." />
   <meta property="og:url" content="https://blackpirat888.github.io/Colibri/" />
+  <meta property="og:image" content="https://blackpirat888.github.io/Colibri/assets/og-cover.png" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#090D16" />
-
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Colibri",
-    "operatingSystem": "Android",
-    "applicationCategory": "UtilitiesApplication",
-    "identifier": "com.colibrilabs.colibri",
-    "url": "https://blackpirat888.github.io/Colibri/",
-    "downloadUrl": "https://play.google.com/store/apps/details?id=com.colibrilabs.colibri",
-    "description": "Lightweight 100% offline Android utility designed for analyzing structural patterns in early-era datasets (2009–2012) using an embedded read-only reference set.",
-    "author": {
-      "@type": "Organization",
-      "name": "Colibri Labs",
-      "email": "blackpirat888@gmail.com"
-    },
-    "offers": {
-      "@type": "Offer",
-      "price": "1.11",
-      "priceCurrency": "USD"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Colibri",
+  "operatingSystem": "Android",
+  "applicationCategory": "UtilitiesApplication",
+  "identifier": "com.colibrilabs.colibri",
+  "inLanguage": "en",
+  "url": "https://blackpirat888.github.io/Colibri/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.colibrilabs.colibri",
+  "description": "Colibri (com.colibrilabs.colibri) is a 100% offline Android utility for analyzing structural patterns in early-era datasets (2009–2012). One-time purchase, zero ads, zero subscriptions.",
+  "author": {
+    "@type": "Organization",
+    "name": "Colibri Labs",
+    "url": "https://blackpirat888.github.io/",
+    "email": "blackpirat888@gmail.com"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "1.11",
+    "priceCurrency": "USD"
   }
+}
   </script>
-
   <style>
     :root {
       --bg: #090d16;
@@ -49,516 +60,231 @@
       --text: #f3f4f6;
       --muted: #9ca3af;
       --emerald: #34d399;
-      --maxw: 960px;
+      --maxw: 980px;
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Noto Sans CJK SC", "Noto Sans CJK JP", "Noto Sans CJK KR", Arial, sans-serif;
       background: radial-gradient(circle at 50% 0%, #162038 0%, var(--bg) 55%);
       color: var(--text);
       line-height: 1.65;
       min-height: 100vh;
     }
-
     a { color: var(--gold-light); text-decoration: none; }
     a:hover { text-decoration: underline; }
-
-    .container {
-      max-width: var(--maxw);
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
+    .container { max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
     header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
+      position: sticky; top: 0; z-index: 50;
       backdrop-filter: blur(14px);
-      background: rgba(9, 13, 22, 0.86);
+      background: rgba(9, 13, 22, 0.88);
       border-bottom: 1px solid var(--border-subtle);
     }
-
     .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 14px 0;
-      gap: 12px;
-      flex-wrap: wrap;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 13px 0; gap: 12px; flex-wrap: wrap;
     }
-
     .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 700;
-      font-size: 1.2rem;
-      letter-spacing: 0.02em;
-      color: var(--gold-light);
+      display: flex; align-items: center; gap: 10px;
+      font-weight: 700; font-size: 1.18rem; letter-spacing: 0.02em; color: var(--gold-light);
     }
-
+    .brand-home { display: inline-flex; align-items: center; gap: 10px; color: var(--gold-light); text-decoration: none !important; }
     .brand-badge {
-      width: 30px;
-      height: 30px;
-      border-radius: 8px;
+      width: 30px; height: 30px; border-radius: 8px;
       background: linear-gradient(135deg, #f6dc8b 0%, #b8891e 100%);
-      color: #090d16;
-      font-weight: 800;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.95rem;
+      color: #090d16; font-weight: 800;
+      display: inline-flex; align-items: center; justify-content: center; font-size: 0.95rem;
     }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      flex-wrap: wrap;
-      font-size: 0.92rem;
+    .cl-hub-pill {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 5px 12px; border-radius: 999px;
+      font-size: 12.5px; font-weight: 750; text-decoration: none !important;
+      color: #f5c76b; background: rgba(245, 199, 107, 0.1);
+      border: 1px solid rgba(245, 199, 107, 0.34); transition: 0.15s ease; white-space: nowrap;
     }
-
+    .cl-hub-pill:hover { background: rgba(245, 199, 107, 0.2); border-color: #f5c76b; }
+    .nav-links { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; font-size: 0.9rem; }
     .lang-switch {
-      display: inline-flex;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 2px;
+      display: inline-flex; align-items: center; flex-wrap: wrap; gap: 2px;
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 999px; padding: 3px;
     }
-
     .lang-btn {
-      background: transparent;
-      border: none;
-      color: var(--muted);
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s ease;
+      background: transparent; border: none; color: var(--muted);
+      padding: 4px 10px; border-radius: 999px;
+      font-size: 0.8rem; font-weight: 650; cursor: pointer;
+      text-decoration: none !important; transition: all 0.18s ease;
     }
-
-    .lang-btn.active {
+    .lang-btn:hover { color: var(--text); }
+    .lang-btn.active, .lang-btn[aria-current="page"] {
       background: linear-gradient(135deg, #f3cf7a, #c7982c);
-      color: #090d16;
+      color: #090d16 !important;
     }
-
-    .hero {
-      padding: 68px 0 48px;
-      text-align: center;
-    }
-
+    .hero { padding: 64px 0 46px; text-align: center; }
     .pill {
-      display: inline-block;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: var(--gold-dim);
-      border: 1px solid var(--border);
-      color: var(--gold-light);
-      font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 18px;
-      letter-spacing: 0.03em;
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: var(--gold-dim); border: 1px solid var(--border);
+      color: var(--gold-light); font-size: 0.81rem; font-weight: 600;
+      margin-bottom: 18px; letter-spacing: 0.03em;
     }
-
     h1 {
-      font-size: clamp(2.1rem, 5vw, 3.2rem);
-      line-height: 1.15;
-      margin-bottom: 14px;
+      font-size: clamp(2.0rem, 4.8vw, 3.1rem); line-height: 1.18; margin-bottom: 14px;
       background: linear-gradient(180deg, #fff6d6 0%, #d4af37 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
-
-    .subtitle {
-      max-width: 680px;
-      margin: 0 auto 28px;
-      color: var(--muted);
-      font-size: 1.08rem;
-    }
-
-    .cta-row {
-      display: flex;
-      justify-content: center;
-      gap: 14px;
-      flex-wrap: wrap;
-      margin-bottom: 14px;
-    }
-
+    .subtitle { max-width: 700px; margin: 0 auto 28px; color: var(--muted); font-size: 1.06rem; }
+    .cta-row { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-bottom: 14px; }
     .btn-primary {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
+      display: inline-flex; align-items: center; gap: 8px;
       background: linear-gradient(135deg, #f6dc8b 0%, #c8982a 100%);
-      color: #090d16;
-      font-weight: 700;
-      padding: 13px 26px;
-      border-radius: 12px;
-      box-shadow: 0 8px 26px rgba(212, 175, 55, 0.25);
-      transition: transform 0.15s ease;
+      color: #090d16; font-weight: 700; padding: 13px 26px; border-radius: 12px;
+      box-shadow: 0 8px 26px rgba(212, 175, 55, 0.25); transition: transform 0.15s ease;
     }
-
-    .btn-primary:hover {
-      transform: translateY(-1px);
-      text-decoration: none;
-    }
-
+    .btn-primary:hover { transform: translateY(-1px); text-decoration: none; }
     .btn-secondary {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--bg-card);
-      color: var(--text);
-      border: 1px solid var(--border);
-      font-weight: 600;
-      padding: 13px 22px;
-      border-radius: 12px;
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--bg-card); color: var(--text); border: 1px solid var(--border);
+      font-weight: 600; padding: 13px 22px; border-radius: 12px;
     }
-
-    .btn-secondary:hover {
-      background: #172033;
-      text-decoration: none;
-    }
-
-    .social-row {
-      display: flex;
-      justify-content: center;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 18px;
-    }
-
+    .btn-secondary:hover { background: #172033; text-decoration: none; }
+    .social-row { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
     .btn-social {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 8px 16px;
-      border-radius: 999px;
-      background: rgba(17, 24, 39, 0.75);
-      border: 1px solid rgba(224, 184, 76, 0.24);
-      color: var(--gold-light);
-      font-size: 0.85rem;
-      font-weight: 600;
-      transition: all 0.18s ease;
+      display: inline-flex; align-items: center; gap: 7px; padding: 8px 16px; border-radius: 999px;
+      background: rgba(17, 24, 39, 0.75); border: 1px solid rgba(224, 184, 76, 0.24);
+      color: var(--gold-light); font-size: 0.85rem; font-weight: 600; transition: all 0.18s ease;
     }
-
-    .btn-social:hover {
-      background: rgba(224, 184, 76, 0.14);
-      border-color: var(--gold);
-      text-decoration: none;
-      transform: translateY(-1px);
-    }
-
-    .btn-social svg {
-      width: 15px;
-      height: 15px;
-      flex-shrink: 0;
-    }
-
-    .meta-note {
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    section {
-      padding: 34px 0;
-    }
-
-    h2 {
-      font-size: 1.55rem;
-      margin-bottom: 18px;
-      color: var(--gold-light);
-    }
-
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 18px;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 18px;
-    }
-
+    .btn-social:hover { background: rgba(224, 184, 76, 0.14); border-color: var(--gold); text-decoration: none; transform: translateY(-1px); }
+    .btn-social svg { width: 15px; height: 15px; flex-shrink: 0; }
+    .meta-note { font-size: 0.85rem; color: var(--muted); }
+    section { padding: 32px 0; }
+    h2 { font-size: 1.5rem; margin-bottom: 18px; color: var(--gold-light); }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
     .card {
       background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-card-alt) 100%);
-      border: 1px solid var(--border-subtle);
-      border-radius: 16px;
-      padding: 22px;
+      border: 1px solid var(--border-subtle); border-radius: 16px; padding: 22px;
     }
-
-    .card.highlight {
-      border-color: var(--border);
-    }
-
-    .card h3 {
-      font-size: 1.08rem;
-      margin-bottom: 8px;
-      color: #ffffff;
-    }
-
-    .card p, .card li {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .card ul {
-      padding-left: 18px;
-      margin-top: 8px;
-    }
-
-    .card li + li {
-      margin-top: 6px;
-    }
-
+    .card.highlight { border-color: var(--border); }
+    .card h3 { font-size: 1.06rem; margin-bottom: 8px; color: #ffffff; }
+    .card p, .card li { color: var(--muted); font-size: 0.94rem; }
+    .card ul { padding-left: 18px; margin-top: 8px; }
+    .card li + li { margin-top: 6px; }
+    .table-wrap { overflow-x: auto; }
     table {
-      width: 100%;
-      border-collapse: collapse;
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: 14px;
-      overflow: hidden;
+      width: 100%; border-collapse: collapse; background: var(--bg-card);
+      border: 1px solid var(--border-subtle); border-radius: 14px; overflow: hidden;
     }
-
-    th, td {
-      text-align: left;
-      padding: 14px 16px;
-      border-bottom: 1px solid var(--border-subtle);
-      font-size: 0.94rem;
-    }
-
-    th {
-      background: rgba(224, 184, 76, 0.09);
-      color: var(--gold-light);
-      font-weight: 600;
-    }
-
+    th, td { text-align: left; padding: 14px 16px; border-bottom: 1px solid var(--border-subtle); font-size: 0.93rem; }
+    th { background: rgba(224, 184, 76, 0.09); color: var(--gold-light); font-weight: 600; }
     td { color: var(--muted); }
     td strong { color: var(--text); }
-
     .faq-item {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: 12px;
-      padding: 18px 20px;
-      margin-bottom: 12px;
+      background: var(--bg-card); border: 1px solid var(--border-subtle);
+      border-radius: 12px; padding: 18px 20px; margin-bottom: 12px;
     }
-
-    .faq-item h3 {
-      font-size: 1rem;
-      color: var(--text);
-      margin-bottom: 6px;
-    }
-
-    .faq-item p {
-      color: var(--muted);
-      font-size: 0.93rem;
-    }
-
+    .faq-item h3 { font-size: 1rem; color: var(--text); margin-bottom: 6px; }
+    .faq-item p { color: var(--muted); font-size: 0.93rem; }
+    .legal-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
     .legal-box {
-      background: var(--bg-card-alt);
-      border: 1px solid var(--border-subtle);
-      border-radius: 14px;
-      padding: 24px;
-      margin-bottom: 20px;
+      background: var(--bg-card-alt); border: 1px solid var(--border-subtle);
+      border-radius: 14px; padding: 24px;
     }
-
-    .legal-box h3 {
-      color: var(--gold-light);
-      margin-bottom: 10px;
-      font-size: 1.18rem;
+    .legal-box h3 { color: var(--gold-light); margin-bottom: 10px; font-size: 1.15rem; }
+    .legal-box p, .legal-box li { color: var(--muted); font-size: 0.92rem; margin-bottom: 8px; }
+    .legal-box ul { padding-left: 18px; margin-bottom: 10px; }
+    .cl-eco {
+      margin: 28px 0 18px; padding: 20px; border-radius: 18px;
+      background: linear-gradient(145deg, rgba(17, 27, 34, 0.95), rgba(10, 16, 20, 0.97));
+      border: 1px solid rgba(245, 199, 107, 0.28); color: #f4faf7; text-align: left;
     }
-
-    .legal-box p, .legal-box li {
-      color: var(--muted);
-      font-size: 0.92rem;
-      margin-bottom: 8px;
+    .cl-eco-top {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; flex-wrap: wrap; margin-bottom: 14px;
     }
-
-    .legal-box ul {
-      padding-left: 18px;
-      margin-bottom: 10px;
+    .cl-eco-kicker {
+      font-size: 11.5px; font-weight: 800; letter-spacing: 0.08em;
+      text-transform: uppercase; color: #6ee7b7; display: block; margin-bottom: 3px;
     }
-
+    .cl-eco-title { margin: 0 !important; font-size: 18.5px !important; line-height: 1.25 !important; color: #ffffff !important; }
+    .cl-eco-cta {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 9px 15px; border-radius: 11px; font-size: 13.5px; font-weight: 750;
+      text-decoration: none !important; color: #102124 !important;
+      background: linear-gradient(120deg, #fff3c4, #f5c76b 68%, #d4a13e);
+      white-space: nowrap; transition: 0.15s ease;
+    }
+    .cl-eco-cta:hover { filter: brightness(1.07); }
+    .cl-eco-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 11px; }
+    .cl-eco-card {
+      display: flex; flex-direction: column; justify-content: space-between;
+      padding: 13px 14px; border-radius: 13px; text-decoration: none !important;
+      background: rgba(255, 255, 255, 0.035); border: 1px solid rgba(110, 231, 183, 0.18);
+      color: #f4faf7; transition: 0.15s ease;
+    }
+    .cl-eco-card:hover { border-color: #f5c76b; transform: translateY(-2px); }
+    .cl-eco-card strong { font-size: 14.5px; color: #f5c76b; display: block; margin-bottom: 4px; }
+    .cl-eco-card span { font-size: 12.8px; line-height: 1.42; color: #bdd2cc; }
+    .cl-eco-tag { margin-top: 9px; font-size: 11.5px; font-weight: 750; color: #6ee7b7; display: inline-block; }
+    @media (max-width: 720px) { .cl-eco-grid { grid-template-columns: 1fr; } }
     footer {
-      margin-top: 40px;
-      padding: 32px 0 48px;
+      margin-top: 40px; padding: 32px 0 48px;
       border-top: 1px solid var(--border-subtle);
-      color: var(--muted);
-      font-size: 0.88rem;
-      text-align: center;
+      color: var(--muted); font-size: 0.88rem; text-align: center;
     }
-
-    [data-lang="ru"] { display: none; }
-    body.lang-ru [data-lang="en"] { display: none; }
-    body.lang-ru [data-lang="ru"] { display: block; }
-    body.lang-ru span[data-lang="ru"], body.lang-ru a[data-lang="ru"] { display: inline; }
-    span[data-lang="en"], a[data-lang="en"] { display: inline; }
-    span[data-lang="ru"], a[data-lang="ru"] { display: none; }
-
-    .legal-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 18px;
-    }
-
-html[lang="ru"] .cl-en, html:not([lang="ru"]) .cl-ru, body.lang-ru .cl-en { display: none !important; }
-body.lang-ru .cl-ru { display: inline !important; }
-body.lang-ru div.cl-ru, body.lang-ru span.cl-ru-blk { display: block !important; }
-.cl-hub-pill {
-  display: inline-flex; align-items: center; gap: 5px;
-  padding: 5px 12px; border-radius: 999px;
-  font-size: 12.5px; font-weight: 750; text-decoration: none !important;
-  color: #f5c76b; background: rgba(245, 199, 107, 0.1);
-  border: 1px solid rgba(245, 199, 107, 0.34); transition: 0.15s ease; white-space: nowrap;
-}
-.cl-hub-pill:hover { background: rgba(245, 199, 107, 0.2); border-color: #f5c76b; }
-.cl-eco {
-  margin: 28px 0 18px; padding: 20px; border-radius: 18px;
-  background: linear-gradient(145deg, rgba(17, 27, 34, 0.95), rgba(10, 16, 20, 0.97));
-  border: 1px solid rgba(245, 199, 107, 0.28); color: #f4faf7; text-align: left;
-}
-.cl-eco-top {
-  display: flex; align-items: center; justify-content: space-between;
-  gap: 12px; flex-wrap: wrap; margin-bottom: 14px;
-}
-.cl-eco-kicker {
-  font-size: 11.5px; font-weight: 800; letter-spacing: 0.08em;
-  text-transform: uppercase; color: #6ee7b7; display: block; margin-bottom: 3px;
-}
-.cl-eco-title { margin: 0 !important; font-size: 18.5px !important; line-height: 1.25 !important; color: #ffffff !important; }
-.cl-eco-cta {
-  display: inline-flex; align-items: center; gap: 6px;
-  padding: 9px 15px; border-radius: 11px; font-size: 13.5px; font-weight: 750;
-  text-decoration: none !important; color: #102124 !important;
-  background: linear-gradient(120deg, #fff3c4, #f5c76b 68%, #d4a13e);
-  white-space: nowrap; transition: 0.15s ease;
-}
-.cl-eco-cta:hover { filter: brightness(1.07); }
-.cl-eco-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 11px; }
-.cl-eco-card {
-  display: flex; flex-direction: column; justify-content: space-between;
-  padding: 13px 14px; border-radius: 13px; text-decoration: none !important;
-  background: rgba(255, 255, 255, 0.035); border: 1px solid rgba(110, 231, 183, 0.18);
-  color: #f4faf7; transition: 0.15s ease;
-}
-.cl-eco-card:hover { border-color: #f5c76b; transform: translateY(-2px); }
-.cl-eco-card strong { font-size: 14.5px; color: #f5c76b; display: block; margin-bottom: 4px; }
-.cl-eco-card span { font-size: 12.8px; line-height: 1.42; color: #bdd2cc; }
-.cl-eco-tag { margin-top: 9px; font-size: 11.5px; font-weight: 750; color: #6ee7b7; display: inline-block; }
-@media (max-width: 720px) { .cl-eco-grid { grid-template-columns: 1fr; } }
-
   </style>
 </head>
 <body>
-
   <header>
     <div class="container nav">
       <div class="brand">
-        <span class="brand-badge">C</span>
-        <span>Colibri</span>
-        <a class="cl-hub-pill" href="https://blackpirat888.github.io/" target="_blank" rel="noopener"><span class="cl-en">All Colibri Tools · 8 ↗</span><span class="cl-ru">Все проекты · 8 ↗</span></a>
+        <a class="brand-home" href="https://blackpirat888.github.io/Colibri/">
+          <span class="brand-badge">C</span>
+          <span>Colibri</span>
+        </a>
+        <a class="cl-hub-pill" href="https://blackpirat888.github.io/">All Apps ↗</a>
       </div>
       <div class="nav-links">
-        <a href="#features" data-lang="en">Features</a>
-        <a href="#features-ru" data-lang="ru">Возможности</a>
-        <a href="#pricing" data-lang="en">Pricing</a>
-        <a href="#pricing-ru" data-lang="ru">Цена</a>
-        <a href="#faq" data-lang="en">FAQ</a>
-        <a href="#faq-ru" data-lang="ru">Вопросы</a>
-        <a href="#privacy" data-lang="en">Privacy</a>
-        <a href="#privacy-ru" data-lang="ru">Конфиденциальность</a>
-        <a href="#terms" data-lang="en">Terms</a>
-        <a href="#terms-ru" data-lang="ru">Условия</a>
-        <div class="lang-switch" role="group" aria-label="Language switcher">
-          <button class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
-          <button class="lang-btn" id="btn-ru" onclick="setLang('ru')">RU</button>
-        </div>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+        <nav class="lang-switch" aria-label="Language">
+          <a class="lang-btn active" href="https://blackpirat888.github.io/Colibri/" hreflang="en" lang="en" aria-current="page">EN</a>
+          <a class="lang-btn" href="https://blackpirat888.github.io/Colibri/ru/" hreflang="ru" lang="ru">RU</a>
+          <a class="lang-btn" href="https://blackpirat888.github.io/Colibri/de/" hreflang="de" lang="de">DE</a>
+          <a class="lang-btn" href="https://blackpirat888.github.io/Colibri/es/" hreflang="es" lang="es">ES</a>
+          <a class="lang-btn" href="https://blackpirat888.github.io/Colibri/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+          <a class="lang-btn" href="https://blackpirat888.github.io/Colibri/ja/" hreflang="ja" lang="ja">日本語</a>
+          <a class="lang-btn" href="https://blackpirat888.github.io/Colibri/ko/" hreflang="ko" lang="ko">한국어</a>
+        </nav>
       </div>
     </div>
   </header>
 
   <main class="container">
-    <!-- HERO EN -->
-    <section class="hero" data-lang="en">
+    <section class="hero">
       <span class="pill">100% OFFLINE ANDROID ENGINE · ZERO SUBSCRIPTIONS</span>
       <h1>Colibri — One Click, Endless Opportunities</h1>
-      <p class="subtitle">
-        Lightweight on-device utility for structural pattern analysis in early-era datasets (2009–2012).
-        Runs completely offline against an embedded read-only reference set (~3.7M entries) with zero telemetry.
-      </p>
+      <p class="subtitle">Lightweight on-device utility for structural pattern analysis in early-era datasets (2009–2012). Runs completely offline against an embedded read-only reference set (~3.7M entries) with zero telemetry.</p>
       <div class="cta-row">
-        <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.colibrilabs.colibri" rel="noopener">
-          Get it on Google Play
-        </a>
-        <a class="btn-secondary" href="./get/">
-          Smart Store Link (/get/)
-        </a>
+        <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.colibrilabs.colibri" rel="noopener">Get it on Google Play</a>
+        <a class="btn-secondary" href="https://blackpirat888.github.io/Colibri/get/">Smart Store Link (/get/)</a>
       </div>
       <div class="social-row">
-        <a class="btn-social" href="https://www.instagram.com/colibrionyx/" target="_blank" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-          <span>Instagram (EN)</span>
-        </a>
-        <a class="btn-social" href="https://www.instagram.com/colibi_onyx/" target="_blank" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-          <span>Instagram (RU)</span>
-        </a>
+        <a class="btn-social" href="https://www.instagram.com/colibrionyx/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg><span>Instagram (EN)</span></a>
+        <a class="btn-social" href="https://www.instagram.com/colibi_onyx/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg><span>Instagram (RU)</span></a>
       </div>
       <p class="meta-note">Package ID: <code>com.colibrilabs.colibri</code> · One-time purchase ($1.11 USD base) · No ads, no accounts</p>
     </section>
 
-    <!-- HERO RU -->
-    <section class="hero" data-lang="ru">
-      <span class="pill">100% ОФЛАЙН-ДВИЖОК НА ANDROID · БЕЗ ПОДПИСОК</span>
-      <h1>Colibri — Один клик, безграничные возможности</h1>
-      <p class="subtitle">
-        Лёгкая автономная утилита для анализа структурных паттернов в исторических наборах данных (2009–2012).
-        Работает полностью офлайн на вашем смартфоне со встроенной неизменяемой эталонной базой (~3,7 млн записей).
-      </p>
-      <div class="cta-row">
-        <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.colibrilabs.colibri" rel="noopener">
-          Скачать в Google Play
-        </a>
-        <a class="btn-secondary" href="./get/">
-          Быстрая ссылка (/get/)
-        </a>
-      </div>
-      <div class="social-row">
-        <a class="btn-social" href="https://www.instagram.com/colibrionyx/" target="_blank" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-          <span>Instagram (EN)</span>
-        </a>
-        <a class="btn-social" href="https://www.instagram.com/colibi_onyx/" target="_blank" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-          <span>Instagram (RU)</span>
-        </a>
-      </div>
-      <p class="meta-note">Пакет: <code>com.colibrilabs.colibri</code> · Разовая покупка ($1.11 USD базовая цена) · Без рекламы и регистрации</p>
-    </section>
-
-    <!-- FEATURES EN -->
-    <section id="features" data-lang="en">
+    <section id="features">
       <h2>What Colibri Does (and Does Not Do)</h2>
       <div class="grid-3">
-        <div class="card highlight">
-          <h3>1. On-Device Byte Engine</h3>
-          <p>Generates randomized byte-like sequences strictly inside local device memory and evaluates legacy and modern binary representations (<code>compressed</code>, <code>uncompressed</code>, and <code>x-only</code>).</p>
-        </div>
-        <div class="card highlight">
-          <h3>2. Embedded Reference Set</h3>
-          <p>Matches computed cryptographic digests locally against an immutable, read-only embedded dataset (~3.7M structural entries from 2009–2012) and logs any hits to a local <code>MATCHES</code> file.</p>
-        </div>
-        <div class="card highlight">
-          <h3>3. True Air-Gapped Privacy</h3>
-          <p>Operates without internet connections, cloud servers, logins, or analytics trackers. Optional background execution keeps local computation running smoothly on your phone.</p>
-        </div>
+        <div class="card highlight"><h3>1. On-Device Byte Engine</h3><p>Generates randomized byte-like sequences strictly inside local device memory and evaluates legacy and modern binary representations (<code>compressed</code>, <code>uncompressed</code>, and <code>x-only</code>).</p></div>
+        <div class="card highlight"><h3>2. Embedded Reference Set</h3><p>Matches computed cryptographic digests locally against an immutable, read-only embedded dataset (~3.7M structural entries from 2009–2012) and logs any hits to a local <code>MATCHES</code> file.</p></div>
+        <div class="card highlight"><h3>3. True Air-Gapped Privacy</h3><p>Operates without internet connections, cloud servers, logins, or analytics trackers. Optional background execution keeps local computation running smoothly on your phone.</p></div>
       </div>
-
       <div class="grid-2" style="margin-top:18px;">
         <div class="card">
           <h3>Built For</h3>
@@ -579,152 +305,49 @@ body.lang-ru div.cl-ru, body.lang-ru span.cl-ru-blk { display: block !important;
       </div>
     </section>
 
-    <!-- FEATURES RU -->
-    <section id="features-ru" data-lang="ru">
-      <h2>Что делает (и чего не делает) Colibri</h2>
-      <div class="grid-3">
-        <div class="card highlight">
-          <h3>1. Локальный генератор и расчёт</h3>
-          <p>Генерирует случайные байтовые последовательности в оперативной памяти устройства и обрабатывает классические и современные бинарные форматы (<code>compressed</code>, <code>uncompressed</code>, <code>x-only</code>).</p>
-        </div>
-        <div class="card highlight">
-          <h3>2. Встроенная эталонная база</h3>
-          <p>Сверяет вычисленные дайджесты с неизменяемым встроенным набором только для чтения (~3,7 млн записей 2009–2012 гг.) и сохраняет совпадения строго локально в файл <code>MATCHES</code>.</p>
-        </div>
-        <div class="card highlight">
-          <h3>3. Абсолютная офлайн-приватность</h3>
-          <p>Не требует интернета, серверов, регистрации или аналитических трекеров. Поддерживает фоновый режим для непрерывных локальных вычислений прямо на устройстве.</p>
-        </div>
-      </div>
-
-      <div class="grid-2" style="margin-top:18px;">
-        <div class="card">
-          <h3>Для чего создан Colibri</h3>
-          <ul>
-            <li>Образовательное изучение исторических структур данных и алгоритмов</li>
-            <li>Автономный анализ бинарных паттернов на мобильном процессоре</li>
-            <li>Приватная работа в полностью изолированной среде на устройстве</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>Чем Colibri НЕ является</h3>
-          <ul>
-            <li>Не является облачным сервисом, биржей или сетевым клиентом</li>
-            <li>Не подключается к живым сетям и не передаёт данные наружу</li>
-            <li>Не обещает и не гарантирует находок или финансовой выгоды (поставляется «как есть»)</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- PRICING EN -->
-    <section id="pricing" data-lang="en">
+    <section id="pricing">
       <h2>Honest Platform Pricing</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Platform</th>
-            <th>Access Model</th>
-            <th>Recurring Fees & Ads</th>
-            <th>One-Time Price</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Android (Google Play)</strong></td>
-            <td>Complete offline engine & embedded dataset</td>
-            <td>Zero subscriptions, zero ads, zero hidden paywalls</td>
-            <td><strong>$1.11 USD base</strong> (regional Google Play pricing applies)</td>
-          </tr>
-          <tr>
-            <td><strong>iOS / Web</strong></td>
-            <td>Not applicable</td>
-            <td>—</td>
-            <td>Android-exclusive (<code>com.colibrilabs.colibri</code>)</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Platform</th>
+              <th>Access Model</th>
+              <th>Recurring Fees & Ads</th>
+              <th>One-Time Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Android (Google Play)</strong></td>
+              <td>Complete offline engine & embedded dataset</td>
+              <td>Zero subscriptions, zero ads, zero hidden paywalls</td>
+              <td><strong>$1.11 USD base</strong> (regional Google Play pricing applies)</td>
+            </tr>
+            <tr>
+              <td><strong>iOS / Web</strong></td>
+              <td>Not applicable</td>
+              <td>—</td>
+              <td>Android-exclusive (<code>com.colibrilabs.colibri</code>)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
-    <!-- PRICING RU -->
-    <section id="pricing-ru" data-lang="ru">
-      <h2>Честная цена без подписок</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Платформа</th>
-            <th>Модель доступа</th>
-            <th>Подписки и реклама</th>
-            <th>Разовая стоимость</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Android (Google Play)</strong></td>
-            <td>Полный офлайн-движок и встроенная база</td>
-            <td>Ноль подписок, ноль рекламы, ноль скрытых платежей</td>
-            <td><strong>$1.11 USD (базовая)</strong> — региональная цена Google Play</td>
-          </tr>
-          <tr>
-            <td><strong>iOS / Web</strong></td>
-            <td>Не выпускается</td>
-            <td>—</td>
-            <td>Эксклюзивно для Android (<code>com.colibrilabs.colibri</code>)</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <!-- FAQ EN -->
-    <section id="faq" data-lang="en">
+    <section id="faq">
       <h2>Frequently Asked Questions</h2>
-      <div class="faq-item">
-        <h3>Does Colibri require an internet connection?</h3>
-        <p>No. Once installed from Google Play, Colibri operates 100% offline. All generation, formatting, and reference comparisons happen locally on your Android device.</p>
-      </div>
-      <div class="faq-item">
-        <h3>Does the app collect any personal or device data?</h3>
-        <p>No. Colibri has no user accounts, no cloud backend, no advertising SDKs, and no telemetry. Nothing leaves your smartphone.</p>
-      </div>
-      <div class="faq-item">
-        <h3>Why can Colibri run in the background?</h3>
-        <p>When computation is active, Android allows Colibri to maintain a local foreground/background process so your analytical session is not interrupted when you switch apps or lock the screen. No network traffic is used.</p>
-      </div>
-      <div class="faq-item">
-        <h3>Are there any monthly subscriptions?</h3>
-        <p>Never. Colibri is a single one-time purchase via Google Play Billing with zero recurring charges.</p>
-      </div>
+      <div class="faq-item"><h3>Does Colibri require an internet connection?</h3><p>No. Once installed from Google Play, Colibri operates 100% offline. All generation, formatting, and reference comparisons happen locally on your Android device.</p></div>
+      <div class="faq-item"><h3>Does the app collect any personal or device data?</h3><p>No. Colibri has no user accounts, no cloud backend, no advertising SDKs, and no telemetry. Nothing leaves your smartphone.</p></div>
+      <div class="faq-item"><h3>Why can Colibri run in the background?</h3><p>When computation is active, Android allows Colibri to maintain a local foreground/background process so your analytical session is not interrupted when you switch apps or lock the screen. No network traffic is used.</p></div>
+      <div class="faq-item"><h3>Are there any monthly subscriptions?</h3><p>Never. Colibri is a single one-time purchase via Google Play Billing with zero recurring charges.</p></div>
     </section>
 
-    <!-- FAQ RU -->
-    <section id="faq-ru" data-lang="ru">
-      <h2>Частые вопросы (FAQ)</h2>
-      <div class="faq-item">
-        <h3>Нужен ли интернет для работы Colibri?</h3>
-        <p>Нет. После установки из Google Play приложение работает на 100% офлайн. Генерация, преобразование форматов и сверка с встроенной базой выполняются исключительно на вашем телефоне.</p>
-      </div>
-      <div class="faq-item">
-        <h3>Собирает ли приложение личные данные?</h3>
-        <p>Нет. В Colibri нет аккаунтов, облачных серверов, рекламных модулей и телеметрии. Никакая информация не покидает ваше устройство.</p>
-      </div>
-      <div class="faq-item">
-        <h3>Зачем приложению работа в фоновом режиме?</h3>
-        <p>Во время активных вычислений Colibri может продолжать локальную работу в фоне, чтобы процесс не обрывался при блокировке экрана или переключении между приложениями. Интернет при этом не используется.</p>
-      </div>
-      <div class="faq-item">
-        <h3>Есть ли внутри ежемесячные подписки или платные функции?</h3>
-        <p>Нет. Приложение приобретается один раз через официальный Google Play Billing — без подписок, рекламы и доплат.</p>
-      </div>
-    </section>
-
-    <!-- LEGAL DOCUMENTS -->
     <section id="legal">
-      <h2 data-lang="en">Privacy Policy & Terms of Use</h2>
-      <h2 data-lang="ru">Политика конфиденциальности и Условия использования</h2>
-
+      <h2>Privacy Policy & Terms of Use</h2>
       <div class="legal-grid">
         <div class="legal-box" id="privacy">
-          <h3>Privacy Policy (EN) — Colibri</h3>
+          <h3>Privacy Policy — Colibri</h3>
           <p><strong>Effective Date:</strong> December 2025 · <strong>Package:</strong> <code>com.colibrilabs.colibri</code></p>
           <ul>
             <li><strong>Zero Data Collection:</strong> Colibri does not collect, store, share, or transmit personal data, device identifiers, usage analytics, location, contacts, or media files.</li>
@@ -734,20 +357,8 @@ body.lang-ru div.cl-ru, body.lang-ru span.cl-ru-blk { display: block !important;
           </ul>
           <p>Full Markdown file in repository: <a href="https://github.com/blackpirat888/Colibri/blob/main/PRIVACY.md">PRIVACY.md</a></p>
         </div>
-
-        <div class="legal-box" id="privacy-ru">
-          <h3>Политика конфиденциальности (RU) — Colibri</h3>
-          <p><strong>Дата вступления в силу:</strong> Декабрь 2025 · <strong>Пакет:</strong> <code>com.colibrilabs.colibri</code></p>
-          <ul>
-            <li><strong>Нулевой сбор данных:</strong> Colibri не собирает, не хранит и не передаёт персональные данные, идентификаторы устройства, геолокацию, контакты или файлы пользователя.</li>
-            <li><strong>100% автономная работа:</strong> Все вычисления и сверка с встроенным эталонным набором происходят исключительно локально на устройстве без доступа к сети.</li>
-            <li><strong>Локальный журнал:</strong> Любые обнаруженные совпадения записываются только в локальный файл (<code>MATCHES</code>) во внутренней памяти приложения.</li>
-            <li><strong>Оплата:</strong> Покупка обрабатывается напрямую системой Google Play Billing; разработчик не имеет доступа к платёжным реквизитам пользователя.</li>
-          </ul>
-        </div>
-
         <div class="legal-box" id="terms">
-          <h3>Terms of Use (EN) — Colibri</h3>
+          <h3>Terms of Use — Colibri</h3>
           <ul>
             <li><strong>Educational & Analytical Purpose:</strong> Colibri is provided strictly as an educational and analytical offline utility for exploring historical data structures (2009–2012).</li>
             <li><strong>"As Is" Disclaimer:</strong> The software is provided "as is" without warranties of any kind. Colibri Labs makes no representations or guarantees regarding computational outcomes or suitability for any specific purpose.</li>
@@ -756,61 +367,32 @@ body.lang-ru div.cl-ru, body.lang-ru span.cl-ru-blk { display: block !important;
           </ul>
           <p>Full Markdown file in repository: <a href="https://github.com/blackpirat888/Colibri/blob/main/TERMS.md">TERMS.md</a></p>
         </div>
-
-        <div class="legal-box" id="terms-ru">
-          <h3>Условия использования (RU) — Colibri</h3>
-          <ul>
-            <li><strong>Назначение:</strong> Colibri предназначен исключительно для образовательного и аналитического исследования исторических структур данных (2009–2012 гг.) в автономной среде.</li>
-            <li><strong>Отказ от гарантий («Как есть»):</strong> Приложение предоставляется по принципу «as is» без каких-либо прямых или косвенных гарантий результата. Разработчик не несёт ответственности за последствия использования или неправомерного применения ПО.</li>
-            <li><strong>Ответственность пользователя:</strong> Пользователь самостоятельно отвечает за соблюдение применимого законодательства своей страны.</li>
-          </ul>
-        </div>
       </div>
     </section>
+
     <aside class="cl-eco" aria-label="Colibri Labs Ecosystem">
-  <div class="cl-eco-top">
-    <div>
-      <span class="cl-eco-kicker">
-        <span class="cl-en">COLIBRI LABS · 100% OFFLINE-FIRST ECOSYSTEM</span>
-        <span class="cl-ru">COLIBRI LABS · ЭКОСИСТЕМА АВТОНОМНЫХ УТИЛИТ</span>
-      </span>
-      <h2 class="cl-eco-title">
-        <span class="cl-en">Explore Other Privacy-First Tools by Colibri Labs</span>
-        <span class="cl-ru">Другие офлайн-инструменты студии Colibri Labs</span>
-      </h2>
-    </div>
-    <a class="cl-eco-cta" href="https://blackpirat888.github.io/" target="_blank" rel="noopener">
-      <span class="cl-en">All 8 Colibri Labs Projects →</span>
-      <span class="cl-ru">Все 8 проектов Colibri Labs →</span>
-    </a>
-  </div>
-  <div class="cl-eco-grid">
-    <a class="cl-eco-card" href="https://blackpirat888.github.io/StencilScale/" target="_blank" rel="noopener">
-      <div>
-        <strong>StencilScale 1:1</strong>
-        <span class="cl-en">True 1:1 stencils, 10s printer kx/ky calibration &amp; tiled PDF up to 6×6 sheets.</span>
-        <span class="cl-ru">Трафареты и лекала 1:1, калибровка принтера за 10 с и сшивка до 6×6 листов.</span>
+      <div class="cl-eco-top">
+        <div>
+          <span class="cl-eco-kicker">COLIBRI LABS · 100% OFFLINE-FIRST ECOSYSTEM</span>
+          <h2 class="cl-eco-title">Explore Other Privacy-First Tools by Colibri Labs</h2>
+        </div>
+        <a class="cl-eco-cta" href="https://blackpirat888.github.io/">Explore All Colibri Labs Apps →</a>
       </div>
-      <b class="cl-eco-tag"><span class="cl-en">Live on App Store ↗</span><span class="cl-ru">В App Store ↗</span></b>
-    </a>
-    <a class="cl-eco-card" href="https://blackpirat888.github.io/Lant/" target="_blank" rel="noopener">
-      <div>
-        <strong>Lant</strong>
-        <span class="cl-en">Calm offline organizer for subscriptions, document expiry dates &amp; receipt checklists.</span>
-        <span class="cl-ru">Спокойный офлайн-органайзер подписок, сроков документов и смет без привязки банка.</span>
+      <div class="cl-eco-grid">
+        <a class="cl-eco-card" href="https://blackpirat888.github.io/StencilScale/?lang=en">
+          <div><strong>StencilScale 1:1</strong><span>True 1:1 stencils, 10s printer kx/ky calibration & tiled PDF up to 6×6 sheets.</span></div>
+          <b class="cl-eco-tag">Live on App Store ↗</b>
+        </a>
+        <a class="cl-eco-card" href="https://blackpirat888.github.io/Lant/?lang=en">
+          <div><strong>Lant</strong><span>Calm offline organizer for subscriptions, document expiry dates & receipt checklists.</span></div>
+          <b class="cl-eco-tag">Google Play & iOS ↗</b>
+        </a>
+        <a class="cl-eco-card" href="https://blackpirat888.github.io/OnSitePair/?lang=en">
+          <div><strong>OnSite Pair</strong><span>Offline Before/After angle-matched photo proof & client-signed SHA-256 PDF acts.</span></div>
+          <b class="cl-eco-tag">App + Free 4:5 Tool ↗</b>
+        </a>
       </div>
-      <b class="cl-eco-tag"><span class="cl-en">Google Play &amp; iOS ↗</span><span class="cl-ru">Google Play и iOS ↗</span></b>
-    </a>
-    <a class="cl-eco-card" href="https://blackpirat888.github.io/OnSitePair/" target="_blank" rel="noopener">
-      <div>
-        <strong>OnSite Pair</strong>
-        <span class="cl-en">Offline Before/After angle-matched photo proof &amp; client-signed SHA-256 PDF acts.</span>
-        <span class="cl-ru">Фотофиксация «До/После» с совмещением ракурса и подписанный PDF-акт приёмки.</span>
-      </div>
-      <b class="cl-eco-tag"><span class="cl-en">App + Free 4:5 Tool ↗</span><span class="cl-ru">Приложение + 4:5 фото ↗</span></b>
-    </a>
-  </div>
-</aside>
+    </aside>
   </main>
 
   <footer>
@@ -827,30 +409,6 @@ body.lang-ru div.cl-ru, body.lang-ru span.cl-ru-blk { display: block !important;
   </footer>
 
   <script>
-    function setLang(lang) {
-      if (lang === 'ru') {
-        document.body.classList.add('lang-ru');
-        document.documentElement.lang = 'ru';
-        document.getElementById('btn-ru').classList.add('active');
-        document.getElementById('btn-en').classList.remove('active');
-      } else {
-        document.body.classList.remove('lang-ru');
-        document.documentElement.lang = 'en';
-        document.getElementById('btn-en').classList.add('active');
-        document.getElementById('btn-ru').classList.remove('active');
-      }
-    }
-
-    (function initLang() {
-      var hash = window.location.hash || '';
-      if (hash.indexOf('-ru') !== -1) {
-        setLang('ru');
-        return;
-      }
-      // Strict English default for all visitors regardless of browser/OS locale
-      setLang('en');
-    })();
-
     (function upgradeAndroidPlayLinks() {
       if (!/Android/i.test(navigator.userAgent || '')) return;
       var pkg = 'com.colibrilabs.colibri';
@@ -861,7 +419,6 @@ body.lang-ru div.cl-ru, body.lang-ru span.cl-ru-blk { display: block !important;
       var intent = 'intent://details?id=' + pkg + referrerParam +
         '#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=' +
         encodeURIComponent(web) + ';end';
-
       var links = document.querySelectorAll('a[href*="play.google.com/store/apps/details?id=com.colibrilabs.colibri"]');
       for (var i = 0; i < links.length; i++) {
         links[i].href = intent;

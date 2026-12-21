@@ -1,15 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://blackpirat888.github.io/Colibri/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/Colibri/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/Colibri/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/Colibri/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/Colibri/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/Colibri/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/Colibri/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/Colibri/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/Colibri/"/>
+  </url>
+  <url>
+    <loc>https://blackpirat888.github.io/Colibri/ru/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/Colibri/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/Colibri/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/Colibri/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/Colibri/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/Colibri/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/Colibri/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/Colibri/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/Colibri/"/>
+  </url>
+  <url>
+    <loc>https://blackpirat888.github.io/Colibri/de/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/Colibri/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/Colibri/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/Colibri/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/Colibri/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/Colibri/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/Colibri/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/Colibri/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/Colibri/"/>
+  </url>
+  <url>
+    <loc>https://blackpirat888.github.io/Colibri/es/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/Colibri/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/Colibri/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/Colibri/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/Colibri/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/Colibri/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/Colibri/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/Colibri/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/Colibri/"/>
+  </url>
+  <url>
+    <loc>https://blackpirat888.github.io/Colibri/zh/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/Colibri/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/Colibri/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/Colibri/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/Colibri/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/Colibri/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/Colibri/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/Colibri/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/Colibri/"/>
+  </url>
+  <url>
+    <loc>https://blackpirat888.github.io/Colibri/ja/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/Colibri/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/Colibri/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/Colibri/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/Colibri/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/Colibri/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/Colibri/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/Colibri/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/Colibri/"/>
+  </url>
+  <url>
+    <loc>https://blackpirat888.github.io/Colibri/ko/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blackpirat888.github.io/Colibri/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://blackpirat888.github.io/Colibri/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://blackpirat888.github.io/Colibri/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://blackpirat888.github.io/Colibri/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blackpirat888.github.io/Colibri/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://blackpirat888.github.io/Colibri/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://blackpirat888.github.io/Colibri/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blackpirat888.github.io/Colibri/"/>
   </url>
   <url>
     <loc>https://blackpirat888.github.io/Colibri/get/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.85</priority>
   </url>
 </urlset>

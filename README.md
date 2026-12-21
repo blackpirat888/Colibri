@@ -16,6 +16,10 @@
   <a href="https://blackpirat888.github.io/Colibri/#privacy"><img src="https://img.shields.io/badge/LEGAL-PRIVACY_%26_TERMS-243D33?style=for-the-badge&labelColor=111615" alt="Privacy Policy & Terms" /></a>
 </p>
 
+<p>
+  🌐 <b>Product Page in 7 Languages:</b> <a href="https://blackpirat888.github.io/Colibri/">English</a> · <a href="https://blackpirat888.github.io/Colibri/ru/">Русский</a> · <a href="https://blackpirat888.github.io/Colibri/de/">Deutsch</a> · <a href="https://blackpirat888.github.io/Colibri/es/">Español</a> · <a href="https://blackpirat888.github.io/Colibri/zh/">简体中文</a> · <a href="https://blackpirat888.github.io/Colibri/ja/">日本語</a> · <a href="https://blackpirat888.github.io/Colibri/ko/">한국어</a>
+</p>
+
 ---
 
 ### Ecosystem & Store Links
@@ -23,7 +27,7 @@
 | Product | Platform | Status | Direct Link |
 | :--- | :--- | :--- | :--- |
 | **Colibri Structural Pattern Engine** | Android (`com.colibrilabs.colibri`) | 🟢 **Live on Google Play** *(One-time purchase)* | [Get App (`/Colibri/get/`)](https://blackpirat888.github.io/Colibri/get/) |
-| **Official Colibri Product & Legal Page** | Overview, Specs, Privacy & Terms (`EN` / `RU`) | 🟢 **Live** | [https://blackpirat888.github.io/Colibri/](https://blackpirat888.github.io/Colibri/) |
+| **Official Colibri Product & Legal Page** | Overview, Specs, Privacy & Terms (`7` Languages) | 🟢 **Live** | [EN](https://blackpirat888.github.io/Colibri/) · [RU](https://blackpirat888.github.io/Colibri/ru/) · [DE](https://blackpirat888.github.io/Colibri/de/) · [ES](https://blackpirat888.github.io/Colibri/es/) · [中文](https://blackpirat888.github.io/Colibri/zh/) · [日本語](https://blackpirat888.github.io/Colibri/ja/) · [한국어](https://blackpirat888.github.io/Colibri/ko/) |
 
 ---
 
